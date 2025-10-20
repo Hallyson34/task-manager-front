@@ -29,7 +29,7 @@ Totalmente containerizada com **Docker** para ambiente de desenvolvimento e prod
 ### 1️⃣ Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/task-manager-front.git
+git clone https://github.com/Hallyson34/task-manager-front.git
 cd task-manager-front
 ```
 
