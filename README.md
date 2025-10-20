@@ -1,36 +1,136 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Task Manager — Next.js + TypeScript
 
-## Getting Started
+Aplicação **Task Manager**, um gerenciador de tarefas desenvolvido com **Next.js**, **TypeScript**, **Material UI** e **Notistack**.  
+Totalmente containerizada com **Docker** para ambiente de desenvolvimento e produção.
 
-First, run the development server:
+---
+
+## 🧩 Tecnologias Utilizadas
+
+- ⚛️ [Next.js 14+](https://nextjs.org/)
+- 💅 [Material UI (MUI)](https://mui.com/)
+- 🍪 [js-cookie](https://github.com/js-cookie/js-cookie)
+- 🔔 [notistack](https://iamhosseindhv.com/notistack)
+- 🐳 [Docker](https://www.docker.com/)
+- 🧠 [TypeScript](https://www.typescriptlang.org/)
+
+---
+
+## ⚙️ Pré-requisitos
+
+- Node.js 18+
+- NPM ou Yarn
+- Docker e Docker Compose instalados
+
+---
+
+## 🧑‍💻 Rodando Localmente (sem Docker)
+
+### 1️⃣ Clonar o repositório
+
+```bash
+git clone https://github.com/seu-usuario/task-manager-front.git
+cd task-manager-front
+```
+
+### 2️⃣ Instalar dependências
+
+```bash
+npm install
+```
+
+### 3️⃣ Criar o arquivo de variáveis de ambiente `.env.local`
+
+```bash
+NEXT_PUBLIC_API_URL=http://localhost:3001
+```
+
+> Essa URL deve apontar para sua API NestJS local.
+
+### 4️⃣ Rodar o projeto
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse: 👉 [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🐳 Rodando com Docker (Ambiente de Desenvolvimento)
 
-## Learn More
+Esse modo usa **hot reload** e sincroniza o código local com o container.
 
-To learn more about Next.js, take a look at the following resources:
+### 1️⃣ Subir o container
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+docker compose up --build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 2️⃣ Acessar no navegador
 
-## Deploy on Vercel
+👉 [http://localhost:3000](http://localhost:3000)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 3️⃣ Parar os containers
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+docker compose down
+```
+
+---
+
+## 🚀 Rodando com Docker (Produção)
+
+Essa versão cria um build otimizado do Next.js e roda o app em modo `production`.
+
+### 1️⃣ Criar imagem de produção
+
+```bash
+docker build -t task-manager-prod .
+```
+
+### 2️⃣ Rodar o container de produção
+
+```bash
+docker run -d -p 3000:3000 task-manager-prod
+```
+
+### 3️⃣ Acessar a aplicação
+
+👉 [http://localhost:3000](http://localhost:3000)
+
+## 🌍 Configurando variáveis de ambiente
+
+O projeto lê as variáveis no arquivo .env.local com o seguinte conteúdo:
+
+```bash
+NEXT_PUBLIC_API_URL=http://localhost:3001
+```
+
+### 🧱 Para Docker (produção):
+
+Você pode passar as variáveis no arquivo .env.production:
+
+```bash
+NEXT_PUBLIC_API_URL=https://urlproducao.com
+```
+
+---
+
+## 🧹 Comandos úteis do Docker
+
+| Ação                         | Comando                       |
+| ---------------------------- | ----------------------------- |
+| Subir containers             | `docker compose up --build`   |
+| Parar containers             | `docker compose down`         |
+| Listar containers            | `docker ps`                   |
+| Entrar no container          | `docker exec -it next_app sh` |
+| Remover tudo (limpeza total) | `docker system prune -af`     |
+
+## 👨‍💻 Autor
+
+**Hallyson Nobres**  
+💼 Desenvolvedor Full-Stack  
+📧 [hallysonnobres@gmail.com](mailto:hallysonnobres@gmail.com)  
+🌐 [LinkedIn](https://www.linkedin.com/in/hallyson-nobres)
+
