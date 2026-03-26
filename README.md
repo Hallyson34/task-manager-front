@@ -79,6 +79,36 @@ docker compose down
 
 ---
 
+## 🔐 Primeiro acesso — Criar usuário admin
+
+**Não existe usuário ou senha padrão.** O primeiro admin é criado pelo script.
+
+### 1️⃣ Configurar o `.env`
+
+Garanta que estão definidos: `DATABASE_URL`, `DIRECT_URL`, `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+
+### 2️⃣ Rodar o script
+
+```bash
+npx tsx scripts/create-admin.ts
+```
+
+Se não tiver o `tsx`: `npm install -D tsx` e rode de novo.
+
+### 3️⃣ Informar os dados quando solicitado
+
+- **Email** — ex.: `admin@seudominio.com`
+- **Senha** — mínimo 6 caracteres
+- **Nome completo**
+
+### 4️⃣ Confirmar o email no Supabase (se exigido)
+
+No **Supabase Dashboard**: **Authentication** → **Users** → confirme o usuário manualmente.
+
+Depois use esse **email** e **senha** para acessar o painel admin (ex.: `/admin/login`).
+
+---
+
 ## 🚀 Rodando com Docker (Produção)
 
 Essa versão cria um build otimizado do Next.js e roda o app em modo `production`.

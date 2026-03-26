@@ -1,0 +1,349 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ========================================
+// USUÁRIOS - Integração com Supabase Auth
+// ========================================
+// IMPORTANTE: O Supabase já gerencia usuários em auth.users
+// Esta tabela é apenas para dados adicionais/perfil
+model User {
+  id    String @id @db.Uuid // Mesmo ID do auth.users do Supabase
+  email String @unique @db.VarChar(255)
+  name  String @db.VarChar(100)
+  
+  // Perfil
+  isActive Boolean @default(true)
+  isAdmin  Boolean @default(false) // Apenas alguns são admin
+  
+  // Metadata adicional
+  phone    String? @db.VarChar(20)
+  avatarUrl String? @db.Text
+  
+  // Timestamps
+  createdAt DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @db.Timestamptz(3)
+  deletedAt DateTime? @db.Timestamptz(3)
+  
+  // Relacionamentos - Carros
+  carsCreated Car[] @relation("CarCreatedBy")
+  carsUpdated Car[] @relation("CarUpdatedBy")
+  carsDeleted Car[] @relation("CarDeletedBy")
+  
+  // Relacionamentos - Motos
+  motorcyclesCreated Motorcycle[] @relation("MotorcycleCreatedBy")
+  motorcyclesUpdated Motorcycle[] @relation("MotorcycleUpdatedBy")
+  motorcyclesDeleted Motorcycle[] @relation("MotorcycleDeletedBy")
+  
+  // Relacionamentos - Auditoria
+  auditLogs AuditLog[]
+  
+  @@index([email])
+  @@index([isAdmin])
+  @@index([isActive])
+  @@map("users")
+}
+
+// ========================================
+// CARROS
+// ========================================
+model Car {
+  id String @id @default(uuid()) @db.Uuid
+  
+  // ========== Informações Básicas ==========
+  brand    String  @db.VarChar(100)
+  model    String  @db.VarChar(100)
+  version  String? @db.VarChar(100)
+  category String  @db.VarChar(50)
+  
+  // ========== Ano e Quilometragem ==========
+  yearManufacture Int  @db.Integer
+  yearModel       Int  @db.Integer
+  mileage         Int? @db.Integer
+  
+  // ========== Motor e Performance ==========
+  fuelType     String  @db.VarChar(50) // Flex, Gasolina, Diesel, Etanol, Elétrico, Híbrido
+  transmission String  @db.VarChar(50) // Automático, Manual, Automatizado, CVT
+  engineSize   String? @db.VarChar(20) // Ex: "2.0", "1.6 Turbo"
+  
+  // ========== Aparência ==========
+  color String @db.VarChar(50)
+  
+  // ========== Preço e Negociação ==========
+  price        Decimal @db.Decimal(10, 2)
+  acceptsTrade Boolean @default(false)
+  
+  // ========== Características ==========
+  doors Int @default(4) @db.SmallInt
+  seats Int @default(5) @db.SmallInt
+  
+  // ========== Opcionais (JSON) ==========
+  // Estrutura: [{ category: "segurança", name: "Airbag", icon: "shield" }, ...]
+  features Json @default("[]") @db.JsonB
+  
+  // ========== Documentação ==========
+  licensePlateEnd String? @db.VarChar(1)
+  
+  // ========== Observações ==========
+  observations String? @db.Text
+  highlights   String? @db.Text // Destaques para aparecer em cards
+  
+  // ========== Imagens ==========
+  images             String[] // URLs públicas (full)
+  imagesThumbnails   String[] // URLs públicas (thumb)
+  imagePaths         String[] // Paths no Storage para deletar (ex: cars/id/0.webp)
+  imageThumbnailPaths String[] // Paths das thumbs no Storage
+  
+  // ========== SEO ==========
+  slug        String  @unique @db.VarChar(255) // URL amigável: "honda-civic-2020-branco"
+  metaTitle   String? @db.VarChar(100)
+  metaDescription String? @db.VarChar(200)
+  
+  // ========== Status ==========
+  active   Boolean @default(true) // Visível no site
+  featured Boolean @default(false) // Destaque na home
+  sold     Boolean @default(false) // Vendido
+  
+  // ========== Analytics ==========
+  viewCount Int @default(0) // Cache de visualizações
+  
+  // ========== Auditoria ==========
+  createdById String?   @db.Uuid
+  createdBy   User?     @relation("CarCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt   DateTime  @default(now()) @db.Timestamptz(3)
+  
+  updatedById String?   @db.Uuid
+  updatedBy   User?     @relation("CarUpdatedBy", fields: [updatedById], references: [id], onDelete: SetNull)
+  updatedAt   DateTime  @updatedAt @db.Timestamptz(3)
+  
+  deletedById String?   @db.Uuid
+  deletedBy   User?     @relation("CarDeletedBy", fields: [deletedById], references: [id], onDelete: SetNull)
+  deletedAt   DateTime? @db.Timestamptz(3) // Soft delete
+  
+  // Relacionamentos
+  auditLogs    AuditLog[]
+  
+  // ========== Índices ==========
+  @@index([active, deletedAt]) // Composto para listagens
+  @@index([featured, active])
+  @@index([brand, model])
+  @@index([category])
+  @@index([price])
+  @@index([yearModel])
+  @@index([slug])
+  @@index([sold])
+  @@index([features], type: Gin) // GIN para busca em JSONB
+  @@index([createdAt]) // Para ordenação
+  
+  @@map("cars")
+}
+
+// ========================================
+// MOTOCICLETAS
+// ========================================
+model Motorcycle {
+  id String @id @default(uuid()) @db.Uuid
+  
+  // ========== Informações Básicas ==========
+  brand    String  @db.VarChar(100)
+  model    String  @db.VarChar(100)
+  version  String? @db.VarChar(100)
+  category String? @db.VarChar(50) // Scooter, Trail, Custom, etc
+  
+  // ========== Ano e Quilometragem ==========
+  yearManufacture Int @db.Integer
+  yearModel       Int @db.Integer
+  mileage         Int @db.Integer
+  
+  // ========== Motor e Performance ==========
+  fuelType         String  @db.VarChar(50)
+  transmission     String  @default("Manual") @db.VarChar(50)
+  engineSize       String? @db.VarChar(20)
+  enginePower      String? @db.VarChar(20) // Ex: "15 cv"
+  cylinderCapacity String? @db.VarChar(20) // Ex: "300cc"
+  
+  // ========== Características ==========
+  style     String? @db.VarChar(50) // Street, Sport, Custom, Trail
+  condition String  @default("Seminova") @db.VarChar(20)
+  
+  // ========== Aparência ==========
+  color String @db.VarChar(50)
+  
+  // ========== Preço e Negociação ==========
+  price        Decimal @db.Decimal(10, 2)
+  acceptsTrade Boolean @default(false)
+  
+  // ========== Opcionais (JSON) ==========
+  // Estrutura: [{ category: "segurança", name: "ABS" }, ...]
+  features Json @default("[]") @db.JsonB
+  
+  // ========== Documentação ==========
+  licensePlateEnd  String?  @db.VarChar(1)
+  licensed         Boolean  @default(true)
+  ownerCount       Int      @default(1) @db.SmallInt
+  factoryReviewed  Boolean  @default(false)
+  scheduledReviews Boolean  @default(false)
+  
+  // ========== Observações ==========
+  observations String? @db.Text
+  highlights   String? @db.Text
+  
+  // ========== Imagens ==========
+  images              String[]
+  imagesThumbnails    String[]
+  imagePaths          String[]
+  imageThumbnailPaths String[]
+  
+  // ========== SEO ==========
+  slug            String  @unique @db.VarChar(255)
+  metaTitle       String? @db.VarChar(100)
+  metaDescription String? @db.VarChar(200)
+  
+  // ========== Status ==========
+  active   Boolean @default(true)
+  featured Boolean @default(false)
+  sold     Boolean @default(false)
+  
+  // ========== Analytics ==========
+  viewCount Int @default(0)
+  
+  // ========== Auditoria ==========
+  createdById String?   @db.Uuid
+  createdBy   User?     @relation("MotorcycleCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt   DateTime  @default(now()) @db.Timestamptz(3)
+  
+  updatedById String?   @db.Uuid
+  updatedBy   User?     @relation("MotorcycleUpdatedBy", fields: [updatedById], references: [id], onDelete: SetNull)
+  updatedAt   DateTime  @updatedAt @db.Timestamptz(3)
+  
+  deletedById String?   @db.Uuid
+  deletedBy   User?     @relation("MotorcycleDeletedBy", fields: [deletedById], references: [id], onDelete: SetNull)
+  deletedAt   DateTime? @db.Timestamptz(3)
+  
+  // Relacionamentos
+  auditLogs    AuditLog[]
+  
+  // ========== Índices ==========
+  @@index([active, deletedAt])
+  @@index([featured, active])
+  @@index([brand, model])
+  @@index([category])
+  @@index([price])
+  @@index([yearModel])
+  @@index([style])
+  @@index([slug])
+  @@index([sold])
+  @@index([features], type: Gin)
+  @@index([createdAt])
+  
+  @@map("motorcycles")
+}
+
+// ========================================
+// AUDITORIA - Log de todas as ações
+// ========================================
+model AuditLog {
+  id String @id @default(uuid()) @db.Uuid
+  
+  // Quem fez a ação
+  userId String? @db.Uuid
+  user   User?   @relation(fields: [userId], references: [id], onDelete: SetNull)
+  
+  // Qual entidade foi afetada
+  entityType String  @db.VarChar(50) // "Car", "Motorcycle", "User"
+  entityId   String  @db.Uuid
+  
+  // Relacionamentos opcionais (para facilitar queries)
+  carId        String?     @db.Uuid
+  car          Car?        @relation(fields: [carId], references: [id], onDelete: Cascade)
+  motorcycleId String?     @db.Uuid
+  motorcycle   Motorcycle? @relation(fields: [motorcycleId], references: [id], onDelete: Cascade)
+  
+  // O que foi feito
+  action String @db.VarChar(50) // "CREATE", "UPDATE", "DELETE", "RESTORE"
+  
+  // Detalhes da mudança (JSON)
+  // Estrutura: { before: {...}, after: {...}, changes: ["price", "color"] }
+  changes Json? @db.JsonB
+  
+  // Metadata
+  ipAddress String? @db.VarChar(45) // IPv4 ou IPv6
+  userAgent String? @db.Text
+  
+  // Timestamp
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  
+  @@index([userId])
+  @@index([entityType, entityId])
+  @@index([action])
+  @@index([createdAt])
+  @@index([carId])
+  @@index([motorcycleId])
+  
+  @@map("audit_logs")
+}
+
+// ========================================
+// ERROR LOGS - Logs de erros do frontend
+// ========================================
+model ErrorLog {
+  id String @id @default(uuid()) @db.Uuid
+  
+  // Usuário (opcional - pode ser anônimo)
+  userId String? @db.Uuid
+  
+  // Tipo de erro
+  errorType String @db.VarChar(100) // "JavaScript", "API", "Network", "Validation"
+  severity  String @db.VarChar(20) // "LOW", "MEDIUM", "HIGH", "CRITICAL"
+  
+  // Detalhes do erro
+  message    String  @db.Text
+  stackTrace String? @db.Text
+  
+  // Contexto (JSON)
+  // Estrutura: { page: "/carros/123", action: "submit_form", data: {...} }
+  context Json? @db.JsonB
+  
+  // Ambiente
+  url       String? @db.Text
+  userAgent String? @db.Text
+  browser   String? @db.VarChar(100)
+  os        String? @db.VarChar(100)
+  
+  // Status
+  resolved   Boolean   @default(false)
+  resolvedAt DateTime? @db.Timestamptz(3)
+  resolvedBy String?   @db.Uuid
+  
+  // Timestamp
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  
+  @@index([userId])
+  @@index([errorType])
+  @@index([severity])
+  @@index([resolved])
+  @@index([createdAt])
+  
+  @@map("error_logs")
+}
+
+// ========================================
+// CONFIGURAÇÕES DO SISTEMA
+// ========================================
+model SystemConfig {
+  id String @id @default(uuid()) @db.Uuid
+  
+  key   String @unique @db.VarChar(100) // Ex: "site_title", "contact_phone"
+  value String @db.Text
+  type  String @db.VarChar(50) // "string", "number", "boolean", "json"
+  
+  description String? @db.Text
+  
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  
+  @@map("system_config")
+}

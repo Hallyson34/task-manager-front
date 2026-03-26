@@ -1,24 +1,41 @@
-export type RoleType = "ADMIN" | "BASIC_USER";
+// types/auth.ts
+import { User as SupabaseUser } from '@supabase/supabase-js'
 
-export interface AuthUserDto {
-  id: number;
-  name: string;
-  email: string;
-  roles: RoleType[];
+export interface AuthUser extends SupabaseUser {
+  // Campos adicionais se necessário
 }
 
-export interface AuthDto {
-  accessToken: string;
-  user: AuthUserDto;
+export interface UserProfile {
+  id: string
+  email: string
+  name: string
+  isAdmin: boolean
+  isActive: boolean
+  phone?: string
+  avatarUrl?: string
+  createdAt: Date
+  updatedAt: Date
 }
 
-export interface RegisterDto {
-  name: string;
-  email: string;
-  password: string;
+export interface LoginCredentials {
+  email: string
+  password: string
 }
 
-export interface LoginDto {
-  email: string;
-  password: string;
+export interface SignupData extends LoginCredentials {
+  name: string
+}
+
+export interface AuthResponse {
+  success: boolean
+  message?: string
+  user?: UserProfile
+  error?: string
+}
+
+export interface Session {
+  user: AuthUser
+  access_token: string
+  refresh_token: string
+  expires_at: number
 }

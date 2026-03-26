@@ -1,0 +1,483 @@
+{
+  "Fiat": {
+    "Argo": "Hatch",
+    "Bravo": "Hatch",
+    "Cronos": "Sedã",
+    "Doblò": "Van",
+    "Ducato": "Van",
+    "Fastback": "SUV",
+    "Fiorino": "Van",
+    "Freemont": "SUV",
+    "Grand Siena": "Sedã",
+    "Idea": "Hatch",
+    "Linea": "Sedã",
+    "Mobi": "Hatch",
+    "Palio": "Hatch",
+    "Palio Weekend": "Hatch",
+    "Pulse": "SUV",
+    "Punto": "Hatch",
+    "Siena": "Sedã",
+    "Strada": "Pickup",
+    "Toro": "Pickup",
+    "Uno": "Hatch"
+  },
+  "Volkswagen": {
+    "Amarok": "Pickup",
+    "Fox": "Hatch",
+    "Gol": "Hatch",
+    "Golf": "Hatch",
+    "Golf GTI": "Hatch",
+    "ID.4": "SUV",
+    "Jetta": "Sedã",
+    "Kombi": "Van",
+    "Nivus": "SUV",
+    "Novo Polo": "Hatch",
+    "Novo Virtus": "Sedã",
+    "Passat": "Sedã",
+    "Polo": "Hatch",
+    "Polo Track": "Hatch",
+    "Saveiro": "Pickup",
+    "SpaceFox": "Hatch",
+    "T-Cross": "SUV",
+    "Taos": "SUV",
+    "Tiguan": "SUV",
+    "Virtus": "Sedã",
+    "Voyage": "Sedã"
+  },
+  "Chevrolet": {
+    "Agile": "Hatch",
+    "Blazer": "SUV",
+    "Bolt EV": "Hatch",
+    "Camaro": "Cupê",
+    "Captiva": "SUV",
+    "Celta": "Hatch",
+    "Classic": "Sedã",
+    "Cobalt": "Sedã",
+    "Corsa": "Hatch",
+    "Cruze": "Sedã",
+    "Equinox": "SUV",
+    "Montana": "Pickup",
+    "Onix": "Hatch",
+    "Onix Plus": "Sedã",
+    "Prisma": "Sedã",
+    "S10": "Pickup",
+    "Spark EUV": "SUV",
+    "Spin": "Van",
+    "Tracker": "SUV",
+    "Trailblazer": "SUV",
+    "Zafira": "Van"
+  },
+  "Hyundai": {
+    "Azera": "Sedã",
+    "Creta": "SUV",
+    "Elantra": "Sedã",
+    "HB20": "Hatch",
+    "HB20S": "Sedã",
+    "HB20X": "Hatch",
+    "i30": "Hatch",
+    "ix35": "SUV",
+    "Santa Fe": "SUV",
+    "Tucson": "SUV",
+    "Veloster": "Cupê",
+    "Venue": "SUV"
+  },
+  "Toyota": {
+    "Camry": "Sedã",
+    "Corolla": "Sedã",
+    "Corolla Cross": "SUV",
+    "Corolla GR Sport": "Sedã",
+    "Corolla Sedan": "Sedã",
+    "Etios": "Hatch",
+    "Etios Sedan": "Sedã",
+    "Fielder": "Hatch",
+    "Hilux": "Pickup",
+    "Land Cruiser Prado": "SUV",
+    "Prius": "Sedã",
+    "RAV4": "SUV",
+    "SW4": "SUV",
+    "Yaris": "Hatch",
+    "Yaris Sedan": "Sedã"
+  },
+  "Honda": {
+    "Accord": "Sedã",
+    "City": "Sedã",
+    "City Hatch": "Hatch",
+    "Civic": "Sedã",
+    "Civic Type R": "Hatch",
+    "CR-V": "SUV",
+    "Fit": "Hatch",
+    "HR-V": "SUV",
+    "WR-V": "SUV",
+    "ZR-V": "SUV"
+  },
+  "Renault": {
+    "Captur": "SUV",
+    "Clio": "Hatch",
+    "Duster": "SUV",
+    "Duster Oroch": "Pickup",
+    "Fluence": "Sedã",
+    "Kardian": "SUV",
+    "Kwid": "Hatch",
+    "Kwid E-Tech": "Hatch",
+    "Logan": "Sedã",
+    "Master": "Van",
+    "Megane": "Sedã",
+    "Sandero": "Hatch",
+    "Stepway": "Hatch",
+    "Symbol": "Sedã"
+  },
+  "Ford": {
+    "EcoSport": "SUV",
+    "Edge": "SUV",
+    "F-250": "Pickup",
+    "Fiesta": "Hatch",
+    "Focus": "Hatch",
+    "Fusion": "Sedã",
+    "Ka": "Hatch",
+    "Ka+": "Sedã",
+    "Maverick": "Pickup",
+    "Mustang": "Cupê",
+    "Ranger": "Pickup",
+    "Ranger Raptor": "Pickup",
+    "Territory": "SUV",
+    "Transit": "Van"
+  },
+  "Jeep": {
+    "Cherokee": "SUV",
+    "Commander": "SUV",
+    "Compass": "SUV",
+    "Grand Cherokee": "SUV",
+    "Renegade": "SUV",
+    "Wrangler": "SUV"
+  },
+  "Nissan": {
+    "Frontier": "Pickup",
+    "Kicks": "SUV",
+    "Leaf": "Hatch",
+    "March": "Hatch",
+    "Sentra": "Sedã",
+    "Tiida": "Sedã",
+    "Versa": "Sedã"
+  },
+  "BYD": {
+    "Dolphin": "Hatch",
+    "Dolphin Mini": "Hatch",
+    "Han": "Sedã",
+    "King": "Sedã",
+    "Seal": "Sedã",
+    "Shark": "Pickup",
+    "Song Plus": "SUV",
+    "Song Pro": "SUV",
+    "Tan": "SUV",
+    "Yuan Plus": "SUV",
+    "Yuan Pro": "SUV"
+  },
+  "Caoa Chery": {
+    "Arrizo 5": "Sedã",
+    "Arrizo 6": "Sedã",
+    "Celer": "Sedã",
+    "QQ": "Hatch",
+    "Tiggo 2": "SUV",
+    "Tiggo 3X": "SUV",
+    "Tiggo 5X": "SUV",
+    "Tiggo 7": "SUV",
+    "Tiggo 7 Pro": "SUV",
+    "Tiggo 8": "SUV",
+    "Tiggo 8 Pro": "SUV",
+    "Tiggo 9": "SUV"
+  },
+  "GWM": {
+    "Haval H6": "SUV",
+    "Haval H6 GT": "SUV",
+    "Haval Jolion": "SUV",
+    "Ora 03": "Hatch",
+    "Tank 300": "SUV"
+  },
+  "Kia": {
+    "Carnival": "Van",
+    "Cerato": "Sedã",
+    "EV6": "SUV",
+    "Niro": "SUV",
+    "Optima": "Sedã",
+    "Picanto": "Hatch",
+    "Sorento": "SUV",
+    "Soul": "Hatch",
+    "Sportage": "SUV",
+    "Stinger": "Sedã"
+  },
+  "Mitsubishi": {
+    "ASX": "SUV",
+    "Eclipse Cross": "SUV",
+    "L200 Triton": "Pickup",
+    "Lancer": "Sedã",
+    "Outlander": "SUV",
+    "Outlander Sport": "SUV",
+    "Pajero": "SUV",
+    "Pajero Dakar": "SUV",
+    "Pajero Full": "SUV",
+    "Pajero Sport": "SUV"
+  },
+  "Peugeot": {
+    "2008": "SUV",
+    "206": "Hatch",
+    "207": "Hatch",
+    "208": "Hatch",
+    "3008": "SUV",
+    "307": "Hatch",
+    "308": "Hatch",
+    "408": "Sedã",
+    "508": "Sedã",
+    "Boxer": "Van",
+    "Expert": "Van",
+    "e-208": "Hatch",
+    "e-2008": "SUV"
+  },
+  "Citroën": {
+    "Aircross": "SUV",
+    "Basalt": "SUV",
+    "Berlingo": "Van",
+    "C3": "Hatch",
+    "C3 Aircross": "SUV",
+    "C4 Cactus": "SUV",
+    "C4 Lounge": "Sedã",
+    "C4 Pallas": "Sedã",
+    "C5 Aircross": "SUV",
+    "Jumpy": "Van"
+  },
+  "RAM": {
+    "1500": "Pickup",
+    "2500": "Pickup",
+    "3500": "Pickup",
+    "Classic": "Pickup",
+    "Rampage": "Pickup"
+  },
+  "BMW": {
+    "i3": "Hatch",
+    "i4": "Sedã",
+    "iX": "SUV",
+    "iX1": "SUV",
+    "M2": "Cupê",
+    "M3": "Sedã",
+    "M4": "Cupê",
+    "M5": "Sedã",
+    "Série 1": "Hatch",
+    "Série 2": "Cupê",
+    "Série 3": "Sedã",
+    "Série 4": "Cupê",
+    "Série 5": "Sedã",
+    "Série 7": "Sedã",
+    "X1": "SUV",
+    "X2": "SUV",
+    "X3": "SUV",
+    "X4": "SUV",
+    "X5": "SUV",
+    "X6": "SUV",
+    "X7": "SUV",
+    "Z4": "Conversível"
+  },
+  "Mercedes-Benz": {
+    "A 200": "Hatch",
+    "AMG A 35": "Hatch",
+    "AMG C 43": "Sedã",
+    "AMG GT": "Cupê",
+    "C 180": "Sedã",
+    "C 200": "Sedã",
+    "C 300": "Sedã",
+    "CLA 200": "Sedã",
+    "CLA 250": "Sedã",
+    "E 300": "Sedã",
+    "EQA": "SUV",
+    "EQB": "SUV",
+    "EQC": "SUV",
+    "EQE": "Sedã",
+    "EQS": "Sedã",
+    "GLA 200": "SUV",
+    "GLC 300": "SUV",
+    "GLE 400": "SUV",
+    "GLE 450": "SUV",
+    "GLS 450": "SUV",
+    "S 500": "Sedã",
+    "Sprinter": "Van",
+    "Vito": "Van"
+  },
+  "Audi": {
+    "A3": "Sedã",
+    "A4": "Sedã",
+    "A5": "Cupê",
+    "A6": "Sedã",
+    "A7": "Sedã",
+    "Q3": "SUV",
+    "Q5": "SUV",
+    "Q7": "SUV",
+    "Q8": "SUV",
+    "RS3": "Sedã",
+    "RS5": "Cupê",
+    "RS Q8": "SUV",
+    "S3": "Sedã",
+    "SQ5": "SUV",
+    "TT": "Cupê",
+    "e-tron": "SUV",
+    "e-tron GT": "Sedã"
+  },
+  "Volvo": {
+    "C40": "SUV",
+    "EX30": "SUV",
+    "EX40": "SUV",
+    "S60": "Sedã",
+    "S90": "Sedã",
+    "V60": "Hatch",
+    "XC40": "SUV",
+    "XC60": "SUV",
+    "XC90": "SUV"
+  },
+  "Land Rover": {
+    "Defender": "SUV",
+    "Discovery": "SUV",
+    "Discovery Sport": "SUV",
+    "Range Rover": "SUV",
+    "Range Rover Evoque": "SUV",
+    "Range Rover Sport": "SUV",
+    "Range Rover Velar": "SUV"
+  },
+  "Porsche": {
+    "718 Boxster": "Conversível",
+    "718 Cayman": "Cupê",
+    "911 Carrera": "Cupê",
+    "911 Turbo": "Cupê",
+    "Cayenne": "SUV",
+    "Macan": "SUV",
+    "Panamera": "Sedã",
+    "Taycan": "Sedã"
+  },
+  "Jaguar": {
+    "E-Pace": "SUV",
+    "F-Pace": "SUV",
+    "F-Type": "Cupê",
+    "I-Pace": "SUV",
+    "XE": "Sedã",
+    "XF": "Sedã"
+  },
+  "Subaru": {
+    "BRZ": "Cupê",
+    "Forester": "SUV",
+    "Impreza": "Hatch",
+    "Outback": "SUV",
+    "WRX": "Sedã",
+    "XV": "SUV"
+  },
+  "Suzuki": {
+    "Grand Vitara": "SUV",
+    "Ignis": "Hatch",
+    "Jimny": "SUV",
+    "S-Cross": "SUV",
+    "Swift": "Hatch",
+    "Vitara": "SUV"
+  },
+  "Alfa Romeo": {
+    "Giulia": "Sedã",
+    "Giulietta": "Hatch",
+    "Stelvio": "SUV",
+    "Tonale": "SUV"
+  },
+  "JAC": {
+    "e-JS1": "Hatch",
+    "e-JS4": "SUV",
+    "iEV40": "Sedã",
+    "J3": "Hatch",
+    "J5": "Sedã",
+    "T40": "SUV",
+    "T50": "SUV",
+    "T60": "Pickup",
+    "T80": "SUV",
+    "T6": "Pickup",
+    "T8 Hunter": "Pickup"
+  },
+  "Omoda": {
+    "5": "SUV",
+    "E5": "SUV",
+    "7": "SUV"
+  },
+  "Jaecoo": {
+    "7": "SUV"
+  },
+  "GAC": {
+    "Aion ES": "Sedã",
+    "Aion Y": "SUV",
+    "GS4": "SUV"
+  },
+  "Geely": {
+    "EX2": "Hatch",
+    "EX5": "SUV"
+  },
+  "Zeekr": {
+    "001": "Sedã",
+    "7X": "SUV"
+  },
+  "Dodge": {
+    "Challenger": "Cupê",
+    "Charger": "Sedã",
+    "Durango": "SUV",
+    "Journey": "SUV"
+  },
+  "Chrysler": {
+    "300C": "Sedã",
+    "Town & Country": "Van"
+  },
+  "Mini": {
+    "Cooper": "Hatch",
+    "Cooper S": "Hatch",
+    "Countryman": "SUV"
+  },
+  "Lexus": {
+    "ES 300h": "Sedã",
+    "NX 350h": "SUV",
+    "RX 350": "SUV",
+    "RX 450h": "SUV",
+    "UX 250h": "SUV"
+  },
+  "Maserati": {
+    "Ghibli": "Sedã",
+    "GranTurismo": "Cupê",
+    "Grecale": "SUV",
+    "Levante": "SUV"
+  },
+  "Ferrari": {
+    "296 GTB": "Cupê",
+    "F8 Tributo": "Cupê",
+    "Portofino": "Conversível",
+    "Purosangue": "SUV",
+    "Roma": "Cupê",
+    "SF90": "Cupê"
+  },
+  "Lamborghini": {
+    "Huracán": "Cupê",
+    "Revuelto": "Cupê",
+    "Urus": "SUV"
+  },
+  "Bentley": {
+    "Bentayga": "SUV",
+    "Continental GT": "Cupê",
+    "Flying Spur": "Sedã"
+  },
+  "McLaren": {
+    "720S": "Cupê",
+    "750S": "Cupê",
+    "Artura": "Cupê"
+  },
+  "Aston Martin": {
+    "DB12": "Cupê",
+    "DBX": "SUV",
+    "Vantage": "Cupê"
+  },
+  "Rolls-Royce": {
+    "Cullinan": "SUV",
+    "Ghost": "Sedã",
+    "Spectre": "Cupê"
+  },
+  "Lifan": {
+    "X60": "SUV"
+  },
+  "Troller": {
+    "T4": "SUV"
+  }
+}
