@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
-import { Car, Bike } from "lucide-react";
+import { Car, Bike, Motorbike } from "lucide-react";
 import { ImageGallery } from "@/app/components/vehicles/ImageGallery";
 import { VehicleDetailSkeleton, VehicleDetailShell } from "@/app/components/vehicles/VehicleDetailShell";
 
@@ -26,7 +26,6 @@ interface MotorcycleDetail {
   condition: string;
   color: string;
   price: number | string;
-  acceptsTrade: boolean;
   features: any;
   licensePlateEnd?: string;
   licensed: boolean;
@@ -90,7 +89,7 @@ export default function MotorcycleDetailPage() {
       <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-black text-white flex items-center justify-center">
         <div className="text-center space-y-4">
           <div className="bg-gray-800/50 p-5 rounded-full inline-block">
-            <Bike size={40} className="text-gray-600" />
+            <Motorbike size={40} className="text-gray-600" />
           </div>
           <h2 className="text-xl font-bold text-gray-300">
             {error || "Moto não encontrada"}

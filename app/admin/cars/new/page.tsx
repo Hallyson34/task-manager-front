@@ -1,5 +1,5 @@
-import CarForm from "@/app/admin/components/CarForm";
+import CarFormClient from "@/app/admin/components/CarFormClient";
 
 export default function NewCarPage() {
-  return <CarForm />;
+  return <CarFormClient />;
 }

@@ -24,7 +24,6 @@ export const createMotorcycleSchema = z.object({
   color: z.string().min(1, 'Cor é obrigatória'),
 
   price: z.number().positive('Preço deve ser maior que zero'),
-  acceptsTrade: z.boolean().default(false),
 
   features: z.array(z.any()).default([]),
 
@@ -49,11 +48,12 @@ export const createMotorcycleSchema = z.object({
   featured: z.boolean().default(false),
 })
 
+/** Parcial; no PATCH não espalhar `data` inteiro — defaults de arrays podem zerar imagens. */
 export const updateMotorcycleSchema = createMotorcycleSchema.partial()
 
 export const listMotorcyclesFiltersSchema = z.object({
   page: z.number().min(1).default(1),
-  limit: z.number().min(1).max(100).default(20),
+  limit: z.number().min(1).max(1000).default(100),
   brand: z.string().optional(),
   model: z.string().optional(),
   yearMin: z.number().optional(),

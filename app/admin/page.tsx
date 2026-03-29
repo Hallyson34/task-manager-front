@@ -23,13 +23,20 @@ export default function AdminLogin() {
         headers: {
           "Content-Type": "application/json",
         },
+        credentials: "include",
         body: JSON.stringify({ email, password }),
       });
 
       const data = await response.json();
 
       if (response.ok) {
-        router.push("/admin/dashboard");
+        const params = new URLSearchParams(window.location.search);
+        const next = params.get("redirect");
+        if (next && next.startsWith("/") && !next.startsWith("//")) {
+          router.push(next);
+        } else {
+          router.push("/admin/dashboard");
+        }
       } else {
         setError(data.error || "Erro ao fazer login");
       }

@@ -46,6 +46,7 @@ interface VehicleDetailShellProps {
     id: string;
     brand: string;
     model: string;
+    name?: string;
     version?: string;
     category?: string;
     yearManufacture: number;
@@ -56,7 +57,6 @@ interface VehicleDetailShellProps {
     engineSize?: string;
     color: string;
     price: number | string;
-    acceptsTrade: boolean;
     doors?: number;
     seats?: number;
     features: Feature[] | string;
@@ -331,8 +331,14 @@ export function VehicleDetailShell({
       ? `${fmtN(vehicle.mileage)} km`
       : "A consultar";
 
+  const displayTitle =
+    vehicle.name?.trim() ||
+    `${vehicle.brand} ${vehicle.model}`.trim();
+  const showVersionSubtitle =
+    !vehicle.name?.trim() && Boolean(vehicle.version);
+
   const msg = encodeURIComponent(
-    `Olá! Vi ${type === "car" ? "o carro" : "a moto"} ${vehicle.brand} ${vehicle.model}${vehicle.version ? ` ${vehicle.version}` : ""} ${vehicle.yearModel} no site e gostei. Ainda está disponível?`,
+    `Olá! Vi ${type === "car" ? "o carro" : "a moto"} ${displayTitle} ${vehicle.yearModel} no site e gostei. Ainda está disponível?`,
   );
   const waUrl = `https://wa.me/${whatsappNumber}?text=${msg}`;
 
@@ -341,7 +347,7 @@ export function VehicleDetailShell({
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `${vehicle.brand} ${vehicle.model}`,
+          title: displayTitle,
           url,
         });
       } catch {
@@ -375,11 +381,6 @@ export function VehicleDetailShell({
         </Badge>
       )}
       {vehicle.sold && <Badge variant="red">VENDIDO</Badge>}
-      {vehicle.acceptsTrade && (
-        <Badge variant="outline">
-          <BadgeCheck size={10} /> Aceita troca
-        </Badge>
-      )}
     </div>
   );
 
@@ -388,9 +389,9 @@ export function VehicleDetailShell({
       <h1
         className={`font-bold leading-tight ${size === "lg" ? "text-2xl xl:text-3xl" : "text-xl"}`}
       >
-        {vehicle.brand} {vehicle.model}
+        {displayTitle}
       </h1>
-      {vehicle.version && (
+      {showVersionSubtitle && (
         <p className="text-sm text-zinc-400 mt-0.5">{vehicle.version}</p>
       )}
     </>
@@ -501,7 +502,7 @@ export function VehicleDetailShell({
         <div className="container mx-auto px-4 h-12 flex items-center justify-between">
           <Link
             href={backHref}
-            className="flex items-center gap-1.5 text-zinc-400 hover:text-white transition-colors text-sm cursor-pointer"
+            className="flex items-center gap-1.5 text-white hover:text-green-400/80 transition-colors text-sm cursor-pointer"
           >
             <ArrowLeft size={16} />
             <span className="hidden sm:inline">
@@ -510,16 +511,10 @@ export function VehicleDetailShell({
           </Link>
 
           <div className="flex items-center gap-3">
-            {vehicle.viewCount > 0 && (
-              <span className="hidden sm:flex items-center gap-1 text-zinc-500 text-xs">
-                <Eye size={12} />
-                {fmtN(vehicle.viewCount)} visualizações
-              </span>
-            )}
             <button
               type="button"
               onClick={share}
-              className="flex items-center gap-1.5 text-zinc-400 hover:text-white transition-colors text-sm cursor-pointer"
+              className="flex items-center gap-1.5 text-white hover:text-green-400/80 transition-colors text-sm cursor-pointer"
             >
               <Share2 size={15} />
               <span className="hidden sm:inline">Compartilhar</span>
@@ -599,11 +594,6 @@ export function VehicleDetailShell({
           {badgesBlock}
           <div className="mt-1.5">{titleBlock("sm")}</div>
           <div className="mt-2">{priceBlock("sm")}</div>
-          {vehicle.acceptsTrade && (
-            <Badge variant="outline">
-              <BadgeCheck size={10} /> Aceita troca
-            </Badge>
-          )}
         </div>
 
         {/* Quick specs */}
@@ -643,7 +633,7 @@ export function VehicleDetailShell({
               {price}
             </p>
             <p className="text-[11px] text-zinc-500 truncate">
-              {vehicle.brand} {vehicle.model} {vehicle.yearModel}
+              {displayTitle} {vehicle.yearModel}
             </p>
           </div>
           <a

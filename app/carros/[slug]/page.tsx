@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
-import { Car, Bike } from "lucide-react";
+import { Car, Bike, Motorbike } from "lucide-react";
 import { ImageGallery } from "@/app/components/vehicles/ImageGallery";
 import { VehicleDetailSkeleton, VehicleDetailShell } from "@/app/components/vehicles/VehicleDetailShell";
 
@@ -12,6 +12,7 @@ interface CarDetail {
   id: string;
   brand: string;
   model: string;
+  name?: string;
   version?: string;
   category: string;
   yearManufacture: number;
@@ -22,7 +23,6 @@ interface CarDetail {
   engineSize?: string;
   color: string;
   price: number | string;
-  acceptsTrade: boolean;
   doors: number;
   seats: number;
   features: any;
@@ -110,13 +110,13 @@ export default function CarDetailPage() {
       galleryNode={
         <ImageGallery
           images={car.images}
-          alt={`${car.brand} ${car.model} ${car.yearModel}`}
+          alt={`${car.name?.trim() || `${car.brand} ${car.model}`.trim()} ${car.yearModel}`}
         />
       }
       backHref="/carros"
       crossLinkHref="/motos"
       crossLinkLabel="Motos"
-      crossLinkIcon={<Bike size={14} />}
+      crossLinkIcon={<Motorbike size={14} />}
       whatsappNumber={WHATSAPP_NUMBER}
     />
   );

@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "import:cars": "tsx scripts/add-all-cars.ts"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
@@ -55,7 +56,9 @@
     "eslint-plugin-prettier": "^5.5.5",
     "prettier": "^3.8.1",
     "prisma": "^7.3.0",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4.1.18",
+    "tsx": "^4.19.2",
     "typescript": "^5"
   }
 }

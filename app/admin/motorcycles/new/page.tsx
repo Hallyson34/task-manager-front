@@ -1,5 +1,5 @@
-import MotorcycleForm from "@/app/admin/components/MotorcycleForm";
+import MotorcycleFormClient from "@/app/admin/components/MotorcycleFormClient";
 
 export default function NewMotorcyclePage() {
-  return <MotorcycleForm />;
+  return <MotorcycleFormClient />;
 }

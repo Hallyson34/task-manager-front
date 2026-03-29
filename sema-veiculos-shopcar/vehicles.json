@@ -1,0 +1,5491 @@
+[
+  {
+    "shopcarId": "1444174",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/peugeot/207-passion-xs-1-6-16v/11-12/1444174",
+    "brand": "Peugeot",
+    "model": "207",
+    "version": "Passion XS",
+    "category": "Hatch",
+    "yearManufacture": 2011,
+    "yearModel": 2012,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.6",
+    "color": "Prata",
+    "price": 25000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1444174/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1444174/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1444174/0.jpg",
+      "1444174/1.jpg",
+      "1444174/2.jpg",
+      "1444174/3.jpg",
+      "1444174/4.jpg",
+      "1444174/5.jpg",
+      "1444174/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1444174/thumb_0.jpg",
+      "1444174/thumb_1.jpg",
+      "1444174/thumb_2.jpg",
+      "1444174/thumb_3.jpg",
+      "1444174/thumb_4.jpg",
+      "1444174/thumb_5.jpg",
+      "1444174/thumb_6.jpg"
+    ],
+    "metaTitle": "Peugeot 207 Passion XS 2012",
+    "metaDescription": "Peugeot 207 Passion XS seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.6 16v",
+    "name": "Peugeot 207 Passion XS"
+  },
+  {
+    "shopcarId": "1485079",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/bmw/328i-2-0t-16v/12-12/1485079",
+    "brand": "BMW",
+    "model": "Série 3",
+    "version": "328i",
+    "category": "Sedã",
+    "yearManufacture": 2012,
+    "yearModel": 2012,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Branca",
+    "price": 90990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Teto Solar",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1485079/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1485079/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1485079/0.jpg",
+      "1485079/1.jpg",
+      "1485079/2.jpg",
+      "1485079/3.jpg",
+      "1485079/4.jpg",
+      "1485079/5.jpg",
+      "1485079/6.jpg",
+      "1485079/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1485079/thumb_0.jpg",
+      "1485079/thumb_1.jpg",
+      "1485079/thumb_2.jpg",
+      "1485079/thumb_3.jpg",
+      "1485079/thumb_4.jpg",
+      "1485079/thumb_5.jpg",
+      "1485079/thumb_6.jpg",
+      "1485079/thumb_7.jpg"
+    ],
+    "metaTitle": "BMW Série 3 328i 2012",
+    "metaDescription": "BMW Série 3 328i seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0T 16v",
+    "name": "BMW Série 3 328i"
+  },
+  {
+    "shopcarId": "1571871",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/citro-n/c3-hatch-tendance-1-6-16v/14-15/1571871",
+    "brand": "Citroën",
+    "model": "C3",
+    "version": "Tendance",
+    "category": "Hatch",
+    "yearManufacture": 2014,
+    "yearModel": 2015,
+    "mileage": 107000,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.6",
+    "color": "Branca",
+    "price": 45900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Estacionamento",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Som CD",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Teto Solar Panorâmico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1571871/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1571871/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1571871/0.jpg",
+      "1571871/1.jpg",
+      "1571871/2.jpg",
+      "1571871/3.jpg",
+      "1571871/4.jpg",
+      "1571871/5.jpg",
+      "1571871/6.jpg",
+      "1571871/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1571871/thumb_0.jpg",
+      "1571871/thumb_1.jpg",
+      "1571871/thumb_2.jpg",
+      "1571871/thumb_3.jpg",
+      "1571871/thumb_4.jpg",
+      "1571871/thumb_5.jpg",
+      "1571871/thumb_6.jpg",
+      "1571871/thumb_7.jpg"
+    ],
+    "metaTitle": "Citroën C3 Tendance 2015",
+    "metaDescription": "Citroën C3 Tendance seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.6 16v",
+    "name": "Citroën C3 Tendance"
+  },
+  {
+    "shopcarId": "1543038",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/camaro-ss-6-2-v8/10-11/1543038",
+    "brand": "Chevrolet",
+    "model": "Camaro",
+    "version": "SS",
+    "category": "Cupê",
+    "yearManufacture": 2010,
+    "yearModel": 2011,
+    "mileage": 80000,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "6.2",
+    "color": "Prata",
+    "price": 207000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1543038/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1543038/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1543038/0.jpg",
+      "1543038/1.jpg",
+      "1543038/2.jpg",
+      "1543038/3.jpg",
+      "1543038/4.jpg",
+      "1543038/5.jpg",
+      "1543038/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1543038/thumb_0.jpg",
+      "1543038/thumb_1.jpg",
+      "1543038/thumb_2.jpg",
+      "1543038/thumb_3.jpg",
+      "1543038/thumb_4.jpg",
+      "1543038/thumb_5.jpg",
+      "1543038/thumb_6.jpg"
+    ],
+    "metaTitle": "Chevrolet Camaro SS 2011",
+    "metaDescription": "Chevrolet Camaro SS seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "6.2 V8",
+    "name": "Chevrolet Camaro SS"
+  },
+  {
+    "shopcarId": "1516752",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/celta-lt-1-0-4p/11-12/1516752",
+    "brand": "Chevrolet",
+    "model": "Celta",
+    "version": "LT",
+    "category": "Hatch",
+    "yearManufacture": 2011,
+    "yearModel": 2012,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.0",
+    "color": "Prata",
+    "price": 37900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1516752/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1516752/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1516752/2.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1516752/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1516752/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1516752/thumb_2.jpg"
+    ],
+    "imagePaths": ["1516752/0.jpg", "1516752/1.jpg", "1516752/2.jpg"],
+    "imageThumbnailPaths": [
+      "1516752/thumb_0.jpg",
+      "1516752/thumb_1.jpg",
+      "1516752/thumb_2.jpg"
+    ],
+    "metaTitle": "Chevrolet Celta LT 2012",
+    "metaDescription": "Chevrolet Celta LT seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.0",
+    "name": "Chevrolet Celta LT"
+  },
+  {
+    "shopcarId": "1472170",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/honda/city-sedan-lx-1-5-16v/17-17/1472170",
+    "brand": "Honda",
+    "model": "City",
+    "version": "LX",
+    "category": "Sedã",
+    "yearManufacture": 2017,
+    "yearModel": 2017,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.5",
+    "color": "Prata",
+    "price": 71990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1472170/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1472170/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1472170/0.jpg",
+      "1472170/1.jpg",
+      "1472170/2.jpg",
+      "1472170/3.jpg",
+      "1472170/4.jpg",
+      "1472170/5.jpg",
+      "1472170/6.jpg",
+      "1472170/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1472170/thumb_0.jpg",
+      "1472170/thumb_1.jpg",
+      "1472170/thumb_2.jpg",
+      "1472170/thumb_3.jpg",
+      "1472170/thumb_4.jpg",
+      "1472170/thumb_5.jpg",
+      "1472170/thumb_6.jpg",
+      "1472170/thumb_7.jpg"
+    ],
+    "metaTitle": "Honda City LX 2017",
+    "metaDescription": "Honda City LX seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.5 16v",
+    "name": "Honda City LX"
+  },
+  {
+    "shopcarId": "1597730",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/toyota/corolla-gli-1-8-16v/10-11/1597730",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "version": "GLi",
+    "category": "Sedã",
+    "yearManufacture": 2010,
+    "yearModel": 2011,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.8",
+    "color": "Prata",
+    "price": 69000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1597730/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1597730/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1597730/0.jpg",
+      "1597730/1.jpg",
+      "1597730/2.jpg",
+      "1597730/3.jpg",
+      "1597730/4.jpg",
+      "1597730/5.jpg",
+      "1597730/6.jpg",
+      "1597730/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1597730/thumb_0.jpg",
+      "1597730/thumb_1.jpg",
+      "1597730/thumb_2.jpg",
+      "1597730/thumb_3.jpg",
+      "1597730/thumb_4.jpg",
+      "1597730/thumb_5.jpg",
+      "1597730/thumb_6.jpg",
+      "1597730/thumb_7.jpg"
+    ],
+    "metaTitle": "Toyota Corolla GLi 2011",
+    "metaDescription": "Toyota Corolla GLi seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.8 16v",
+    "name": "Toyota Corolla GLi"
+  },
+  {
+    "shopcarId": "1520604",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/toyota/corolla-xei-2-0-16v/13-14/1520604",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "version": "XEi",
+    "category": "Sedã",
+    "yearManufacture": 2013,
+    "yearModel": 2014,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Branca",
+    "price": 79900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1520604/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1520604/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1520604/0.jpg",
+      "1520604/1.jpg",
+      "1520604/2.jpg",
+      "1520604/3.jpg",
+      "1520604/4.jpg",
+      "1520604/5.jpg",
+      "1520604/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1520604/thumb_0.jpg",
+      "1520604/thumb_1.jpg",
+      "1520604/thumb_2.jpg",
+      "1520604/thumb_3.jpg",
+      "1520604/thumb_4.jpg",
+      "1520604/thumb_5.jpg",
+      "1520604/thumb_6.jpg"
+    ],
+    "metaTitle": "Toyota Corolla XEi 2014",
+    "metaDescription": "Toyota Corolla XEi seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0 16v",
+    "name": "Toyota Corolla XEi"
+  },
+  {
+    "shopcarId": "1497787",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/hyundai/creta-platinum-1-0t-12v/23-24/1497787",
+    "brand": "Hyundai",
+    "model": "Creta",
+    "version": "Platinum",
+    "category": "SUV",
+    "yearManufacture": 2023,
+    "yearModel": 2024,
+    "mileage": 17000,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.0",
+    "color": "Prata",
+    "price": 145990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Limpador Traseiro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Painel Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Ponto Cego",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Teto Solar Panorâmico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1497787/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1497787/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1497787/0.jpg",
+      "1497787/1.jpg",
+      "1497787/2.jpg",
+      "1497787/3.jpg",
+      "1497787/4.jpg",
+      "1497787/5.jpg",
+      "1497787/6.jpg",
+      "1497787/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1497787/thumb_0.jpg",
+      "1497787/thumb_1.jpg",
+      "1497787/thumb_2.jpg",
+      "1497787/thumb_3.jpg",
+      "1497787/thumb_4.jpg",
+      "1497787/thumb_5.jpg",
+      "1497787/thumb_6.jpg",
+      "1497787/thumb_7.jpg"
+    ],
+    "metaTitle": "Hyundai Creta Platinum 2024",
+    "metaDescription": "Hyundai Creta Platinum seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.0T 12v",
+    "name": "Hyundai Creta Platinum"
+  },
+  {
+    "shopcarId": "1482900",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/fusion-sel-2-5-16v/11-12/1482900",
+    "brand": "Ford",
+    "model": "Fusion",
+    "version": "SEL",
+    "category": "Sedã",
+    "yearManufacture": 2011,
+    "yearModel": 2012,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.5",
+    "color": "Preta",
+    "price": 49990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1482900/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1482900/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1482900/0.jpg",
+      "1482900/1.jpg",
+      "1482900/2.jpg",
+      "1482900/3.jpg",
+      "1482900/4.jpg",
+      "1482900/5.jpg",
+      "1482900/6.jpg",
+      "1482900/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1482900/thumb_0.jpg",
+      "1482900/thumb_1.jpg",
+      "1482900/thumb_2.jpg",
+      "1482900/thumb_3.jpg",
+      "1482900/thumb_4.jpg",
+      "1482900/thumb_5.jpg",
+      "1482900/thumb_6.jpg",
+      "1482900/thumb_7.jpg"
+    ],
+    "metaTitle": "Ford Fusion SEL 2012",
+    "metaDescription": "Ford Fusion SEL seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.5 16v",
+    "name": "Ford Fusion SEL"
+  },
+  {
+    "shopcarId": "1442437",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/fusion-titanium-2-0t-16v/13-14/1442437",
+    "brand": "Ford",
+    "model": "Fusion",
+    "version": "Titanium",
+    "category": "Sedã",
+    "yearManufacture": 2013,
+    "yearModel": 2014,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Preta",
+    "price": 75000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Painel Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Chuva Parabrisa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Teto Solar",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1442437/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/8.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1442437/thumb_8.jpg"
+    ],
+    "imagePaths": [
+      "1442437/0.jpg",
+      "1442437/1.jpg",
+      "1442437/2.jpg",
+      "1442437/3.jpg",
+      "1442437/4.jpg",
+      "1442437/5.jpg",
+      "1442437/6.jpg",
+      "1442437/7.jpg",
+      "1442437/8.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1442437/thumb_0.jpg",
+      "1442437/thumb_1.jpg",
+      "1442437/thumb_2.jpg",
+      "1442437/thumb_3.jpg",
+      "1442437/thumb_4.jpg",
+      "1442437/thumb_5.jpg",
+      "1442437/thumb_6.jpg",
+      "1442437/thumb_7.jpg",
+      "1442437/thumb_8.jpg"
+    ],
+    "metaTitle": "Ford Fusion Titanium 2014",
+    "metaDescription": "Ford Fusion Titanium seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0T 16v",
+    "name": "Ford Fusion Titanium"
+  },
+  {
+    "shopcarId": "1527452",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/fusion-titanium-2-0t-16v-awd/13-13/1527452",
+    "brand": "Ford",
+    "model": "Fusion",
+    "version": "Titanium AWD",
+    "category": "Sedã",
+    "yearManufacture": 2013,
+    "yearModel": 2013,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Branca",
+    "price": 74990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Estacionamento",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Partida em Rampa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Chuva Parabrisa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Estacionamento",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Sensor de Ponto Cego",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Start/Stop",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Teto Solar",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1527452/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1527452/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1527452/0.jpg",
+      "1527452/1.jpg",
+      "1527452/2.jpg",
+      "1527452/3.jpg",
+      "1527452/4.jpg",
+      "1527452/5.jpg",
+      "1527452/6.jpg",
+      "1527452/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1527452/thumb_0.jpg",
+      "1527452/thumb_1.jpg",
+      "1527452/thumb_2.jpg",
+      "1527452/thumb_3.jpg",
+      "1527452/thumb_4.jpg",
+      "1527452/thumb_5.jpg",
+      "1527452/thumb_6.jpg",
+      "1527452/thumb_7.jpg"
+    ],
+    "metaTitle": "Ford Fusion Titanium AWD 2013",
+    "metaDescription": "Ford Fusion Titanium AWD seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0T 16v",
+    "name": "Ford Fusion Titanium AWD"
+  },
+  {
+    "shopcarId": "1535502",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/vw-volkswagen/gol-trendline-1-0-4p/14-15/1535502",
+    "brand": "Volkswagen",
+    "model": "Gol",
+    "version": "Trendline",
+    "category": "Hatch",
+    "yearManufacture": 2014,
+    "yearModel": 2015,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.0",
+    "color": "Prata",
+    "price": 41990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Limp. e Desemb. Traseiro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1535502/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/8.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/9.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_8.jpg",
+      "/sema-veiculos-shopcar/imagens/1535502/thumb_9.jpg"
+    ],
+    "imagePaths": [
+      "1535502/0.jpg",
+      "1535502/1.jpg",
+      "1535502/2.jpg",
+      "1535502/3.jpg",
+      "1535502/4.jpg",
+      "1535502/5.jpg",
+      "1535502/6.jpg",
+      "1535502/7.jpg",
+      "1535502/8.jpg",
+      "1535502/9.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1535502/thumb_0.jpg",
+      "1535502/thumb_1.jpg",
+      "1535502/thumb_2.jpg",
+      "1535502/thumb_3.jpg",
+      "1535502/thumb_4.jpg",
+      "1535502/thumb_5.jpg",
+      "1535502/thumb_6.jpg",
+      "1535502/thumb_7.jpg",
+      "1535502/thumb_8.jpg",
+      "1535502/thumb_9.jpg"
+    ],
+    "metaTitle": "Volkswagen Gol Trendline 2015",
+    "metaDescription": "Volkswagen Gol Trendline seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.0",
+    "name": "Volkswagen Gol Trendline"
+  },
+  {
+    "shopcarId": "1582382",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/vw-volkswagen/golf-tech-1-6/09-09/1582382",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "version": "Tech",
+    "category": "Hatch",
+    "yearManufacture": 2009,
+    "yearModel": 2009,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.6",
+    "color": "Prata",
+    "price": 39990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [],
+    "imagesThumbnails": [],
+    "imagePaths": [],
+    "imageThumbnailPaths": [],
+    "metaTitle": "Volkswagen Golf Tech 2009",
+    "metaDescription": "Volkswagen Golf Tech seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.6",
+    "name": "Volkswagen Golf Tech"
+  },
+  {
+    "shopcarId": "1437030",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/jeep/grand-cherokee-limited-3-0crd-v6-24v/14-14/1437030",
+    "brand": "Jeep",
+    "model": "Grand Cherokee",
+    "version": "Limited",
+    "category": "SUV",
+    "yearManufacture": 2014,
+    "yearModel": 2014,
+    "mileage": null,
+    "fuelType": "Diesel",
+    "transmission": "Automático",
+    "engineSize": "3.0",
+    "color": "Branca",
+    "price": 140000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Estacionamento",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Partida em Rampa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Partida Remota",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Chuva Parabrisa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Estacionamento",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Sensor de Ponto Cego",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Start/Stop",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1437030/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1437030/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1437030/0.jpg",
+      "1437030/1.jpg",
+      "1437030/2.jpg",
+      "1437030/3.jpg",
+      "1437030/4.jpg",
+      "1437030/5.jpg",
+      "1437030/6.jpg",
+      "1437030/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1437030/thumb_0.jpg",
+      "1437030/thumb_1.jpg",
+      "1437030/thumb_2.jpg",
+      "1437030/thumb_3.jpg",
+      "1437030/thumb_4.jpg",
+      "1437030/thumb_5.jpg",
+      "1437030/thumb_6.jpg",
+      "1437030/thumb_7.jpg"
+    ],
+    "metaTitle": "Jeep Grand Cherokee Limited 2014",
+    "metaDescription": "Jeep Grand Cherokee Limited seminovo, Diesel, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "3.0 V6 CRD",
+    "name": "Jeep Grand Cherokee Limited"
+  },
+  {
+    "shopcarId": "1541996",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/honda/hr-v-exl-1-8-16v/18-19/1541996",
+    "brand": "Honda",
+    "model": "HR-V",
+    "version": "EXL",
+    "category": "SUV",
+    "yearManufacture": 2018,
+    "yearModel": 2019,
+    "mileage": 87000,
+    "fuelType": "Flex",
+    "transmission": "CVT",
+    "engineSize": "1.8",
+    "color": "Branca",
+    "price": 111900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1541996/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1541996/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1541996/0.jpg",
+      "1541996/1.jpg",
+      "1541996/2.jpg",
+      "1541996/3.jpg",
+      "1541996/4.jpg",
+      "1541996/5.jpg",
+      "1541996/6.jpg",
+      "1541996/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1541996/thumb_0.jpg",
+      "1541996/thumb_1.jpg",
+      "1541996/thumb_2.jpg",
+      "1541996/thumb_3.jpg",
+      "1541996/thumb_4.jpg",
+      "1541996/thumb_5.jpg",
+      "1541996/thumb_6.jpg",
+      "1541996/thumb_7.jpg"
+    ],
+    "metaTitle": "Honda HR-V EXL 2019",
+    "metaDescription": "Honda HR-V EXL seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.8 16v",
+    "name": "Honda HR-V EXL"
+  },
+  {
+    "shopcarId": "1564962",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/dodge/journey-r-t-3-6-v6-24v/12-12/1564962",
+    "brand": "Dodge",
+    "model": "Journey",
+    "version": "R/T",
+    "category": "SUV",
+    "yearManufacture": 2012,
+    "yearModel": 2012,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "3.6",
+    "color": "Cinza",
+    "price": 68990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "7 ou 8 Lugares",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1564962/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/8.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1564962/thumb_8.jpg"
+    ],
+    "imagePaths": [
+      "1564962/0.jpg",
+      "1564962/1.jpg",
+      "1564962/2.jpg",
+      "1564962/3.jpg",
+      "1564962/4.jpg",
+      "1564962/5.jpg",
+      "1564962/6.jpg",
+      "1564962/7.jpg",
+      "1564962/8.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1564962/thumb_0.jpg",
+      "1564962/thumb_1.jpg",
+      "1564962/thumb_2.jpg",
+      "1564962/thumb_3.jpg",
+      "1564962/thumb_4.jpg",
+      "1564962/thumb_5.jpg",
+      "1564962/thumb_6.jpg",
+      "1564962/thumb_7.jpg",
+      "1564962/thumb_8.jpg"
+    ],
+    "metaTitle": "Dodge Journey R/T 2012",
+    "metaDescription": "Dodge Journey R/T seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "3.6 V6",
+    "name": "Dodge Journey R/T"
+  },
+  {
+    "shopcarId": "1571869",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/montana-ls-1-4/18-19/1571869",
+    "brand": "Chevrolet",
+    "model": "Montana",
+    "version": "LS",
+    "category": "Pickup",
+    "yearManufacture": 2018,
+    "yearModel": 2019,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.4",
+    "color": "Branca",
+    "price": 54900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1571869/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1571869/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1571869/0.jpg",
+      "1571869/1.jpg",
+      "1571869/2.jpg",
+      "1571869/3.jpg",
+      "1571869/4.jpg",
+      "1571869/5.jpg",
+      "1571869/6.jpg",
+      "1571869/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1571869/thumb_0.jpg",
+      "1571869/thumb_1.jpg",
+      "1571869/thumb_2.jpg",
+      "1571869/thumb_3.jpg",
+      "1571869/thumb_4.jpg",
+      "1571869/thumb_5.jpg",
+      "1571869/thumb_6.jpg",
+      "1571869/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet Montana LS 2019",
+    "metaDescription": "Chevrolet Montana LS seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.4",
+    "name": "Chevrolet Montana LS"
+  },
+  {
+    "shopcarId": "1550757",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/mustang-2-3t-16v/16-16/1550757",
+    "brand": "Ford",
+    "model": "Mustang",
+    "version": "EcoBoost",
+    "category": "Cupê",
+    "yearManufacture": 2016,
+    "yearModel": 2016,
+    "mileage": 40000,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.3",
+    "color": "Prata",
+    "price": 209990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Monitoramento da Pressão dos Pneus",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1550757/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/8.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/9.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_8.jpg",
+      "/sema-veiculos-shopcar/imagens/1550757/thumb_9.jpg"
+    ],
+    "imagePaths": [
+      "1550757/0.jpg",
+      "1550757/1.jpg",
+      "1550757/2.jpg",
+      "1550757/3.jpg",
+      "1550757/4.jpg",
+      "1550757/5.jpg",
+      "1550757/6.jpg",
+      "1550757/7.jpg",
+      "1550757/8.jpg",
+      "1550757/9.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1550757/thumb_0.jpg",
+      "1550757/thumb_1.jpg",
+      "1550757/thumb_2.jpg",
+      "1550757/thumb_3.jpg",
+      "1550757/thumb_4.jpg",
+      "1550757/thumb_5.jpg",
+      "1550757/thumb_6.jpg",
+      "1550757/thumb_7.jpg",
+      "1550757/thumb_8.jpg",
+      "1550757/thumb_9.jpg"
+    ],
+    "metaTitle": "Ford Mustang EcoBoost 2016",
+    "metaDescription": "Ford Mustang EcoBoost seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.3T 16v",
+    "name": "Ford Mustang EcoBoost"
+  },
+  {
+    "shopcarId": "1540016",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/mustang-mach-1-5-0-v8-32v/21-21/1540016",
+    "brand": "Ford",
+    "model": "Mustang",
+    "version": "Mach 1",
+    "category": "Cupê",
+    "yearManufacture": 2021,
+    "yearModel": 2021,
+    "mileage": 22000,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "5.0",
+    "color": "Branca",
+    "price": 498000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alerta de Colisão Frontal",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Alerta de Mudança de Faixa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Estacionamento",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Desembaçador Traseiro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Frenagem Autônoma",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Isofix",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Limpador Traseiro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Monitoramento da Pressão dos Pneus",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Pneus Run Flat",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Rebatimento Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Chuva Parabrisa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Ponto Cego",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1540016/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1540016/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1540016/0.jpg",
+      "1540016/1.jpg",
+      "1540016/2.jpg",
+      "1540016/3.jpg",
+      "1540016/4.jpg",
+      "1540016/5.jpg",
+      "1540016/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1540016/thumb_0.jpg",
+      "1540016/thumb_1.jpg",
+      "1540016/thumb_2.jpg",
+      "1540016/thumb_3.jpg",
+      "1540016/thumb_4.jpg",
+      "1540016/thumb_5.jpg",
+      "1540016/thumb_6.jpg"
+    ],
+    "metaTitle": "Ford Mustang Mach 1 2021",
+    "metaDescription": "Ford Mustang Mach 1 seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "5.0 V8",
+    "name": "Ford Mustang Mach 1"
+  },
+  {
+    "shopcarId": "1523652",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/onix-hatch-premier-1-0t-12v/20-21/1523652",
+    "brand": "Chevrolet",
+    "model": "Onix",
+    "version": "Premier",
+    "category": "Hatch",
+    "yearManufacture": 2020,
+    "yearModel": 2021,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.0",
+    "color": "Preta",
+    "price": 78990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1523652/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/4.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1523652/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1523652/thumb_4.jpg"
+    ],
+    "imagePaths": [
+      "1523652/0.jpg",
+      "1523652/1.jpg",
+      "1523652/2.jpg",
+      "1523652/3.jpg",
+      "1523652/4.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1523652/thumb_0.jpg",
+      "1523652/thumb_1.jpg",
+      "1523652/thumb_2.jpg",
+      "1523652/thumb_3.jpg",
+      "1523652/thumb_4.jpg"
+    ],
+    "metaTitle": "Chevrolet Onix Premier 2021",
+    "metaDescription": "Chevrolet Onix Premier seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.0T 12v",
+    "name": "Chevrolet Onix Premier"
+  },
+  {
+    "shopcarId": "1546114",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/onix-joy-1-0/19-19/1546114",
+    "brand": "Chevrolet",
+    "model": "Onix",
+    "version": "Joy",
+    "category": "Hatch",
+    "yearManufacture": 2019,
+    "yearModel": 2019,
+    "mileage": 90000,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.0",
+    "color": "Branca",
+    "price": 55900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1546114/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1546114/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1546114/0.jpg",
+      "1546114/1.jpg",
+      "1546114/2.jpg",
+      "1546114/3.jpg",
+      "1546114/4.jpg",
+      "1546114/5.jpg",
+      "1546114/6.jpg",
+      "1546114/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1546114/thumb_0.jpg",
+      "1546114/thumb_1.jpg",
+      "1546114/thumb_2.jpg",
+      "1546114/thumb_3.jpg",
+      "1546114/thumb_4.jpg",
+      "1546114/thumb_5.jpg",
+      "1546114/thumb_6.jpg",
+      "1546114/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet Onix Joy 2019",
+    "metaDescription": "Chevrolet Onix Joy seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.0",
+    "name": "Chevrolet Onix Joy"
+  },
+  {
+    "shopcarId": "1471099",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/fiat/palio-attractive-1-4-4p/15-15/1471099",
+    "brand": "Fiat",
+    "model": "Palio",
+    "version": "Attractive",
+    "category": "Hatch",
+    "yearManufacture": 2015,
+    "yearModel": 2015,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.4",
+    "color": "Preta",
+    "price": 49900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1471099/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1471099/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1471099/0.jpg",
+      "1471099/1.jpg",
+      "1471099/2.jpg",
+      "1471099/3.jpg",
+      "1471099/4.jpg",
+      "1471099/5.jpg",
+      "1471099/6.jpg",
+      "1471099/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1471099/thumb_0.jpg",
+      "1471099/thumb_1.jpg",
+      "1471099/thumb_2.jpg",
+      "1471099/thumb_3.jpg",
+      "1471099/thumb_4.jpg",
+      "1471099/thumb_5.jpg",
+      "1471099/thumb_6.jpg",
+      "1471099/thumb_7.jpg"
+    ],
+    "metaTitle": "Fiat Palio Attractive 2015",
+    "metaDescription": "Fiat Palio Attractive seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.4",
+    "name": "Fiat Palio Attractive"
+  },
+  {
+    "shopcarId": "1576174",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/land-rover/range-r-evoque-prestige-tech-2-2t-16v-sd4/15-15/1576174",
+    "brand": "Land Rover",
+    "model": "Range Rover Evoque",
+    "version": "Prestige Tech SD4",
+    "category": "SUV",
+    "yearManufacture": 2015,
+    "yearModel": 2015,
+    "mileage": null,
+    "fuelType": "Diesel",
+    "transmission": "Automático",
+    "engineSize": "2.2",
+    "color": "Branca",
+    "price": 120000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Abertura Automática Porta Malas",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Partida em Rampa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Limpador Traseiro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Start/Stop",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [],
+    "imagesThumbnails": [],
+    "imagePaths": [],
+    "imageThumbnailPaths": [],
+    "metaTitle": "Land Rover Range Rover Evoque Prestige Tech SD4 2015",
+    "metaDescription": "Land Rover Range Rover Evoque Prestige Tech SD4 seminovo, Diesel, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.2T 16v",
+    "name": "Land Rover Range Rover Evoque Prestige Tech SD4"
+  },
+  {
+    "shopcarId": "1437096",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/land-rover/range-r-evoque-pure-2-0t-16v-si4/14-14/1437096",
+    "brand": "Land Rover",
+    "model": "Range Rover Evoque",
+    "version": "Pure Si4",
+    "category": "SUV",
+    "yearManufacture": 2014,
+    "yearModel": 2014,
+    "mileage": 49000,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Preta",
+    "price": 99990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmbio Borboleta",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Ponto Cego",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1437096/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1437096/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1437096/0.jpg",
+      "1437096/1.jpg",
+      "1437096/2.jpg",
+      "1437096/3.jpg",
+      "1437096/4.jpg",
+      "1437096/5.jpg",
+      "1437096/6.jpg",
+      "1437096/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1437096/thumb_0.jpg",
+      "1437096/thumb_1.jpg",
+      "1437096/thumb_2.jpg",
+      "1437096/thumb_3.jpg",
+      "1437096/thumb_4.jpg",
+      "1437096/thumb_5.jpg",
+      "1437096/thumb_6.jpg",
+      "1437096/thumb_7.jpg"
+    ],
+    "metaTitle": "Land Rover Range Rover Evoque Pure Si4 2014",
+    "metaDescription": "Land Rover Range Rover Evoque Pure Si4 seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0T 16v",
+    "name": "Land Rover Range Rover Evoque Pure Si4"
+  },
+  {
+    "shopcarId": "1436769",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/ford/ranger-xlt-3-0tdi-16v-4x4-c-d/10-11/1436769",
+    "brand": "Ford",
+    "model": "Ranger",
+    "version": "XLT",
+    "category": "Pickup",
+    "yearManufacture": 2010,
+    "yearModel": 2011,
+    "mileage": null,
+    "fuelType": "Diesel",
+    "transmission": "Automático",
+    "engineSize": "3.0",
+    "color": "Prata",
+    "price": 69990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Protetor de Caçamba",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1436769/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1436769/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1436769/0.jpg",
+      "1436769/1.jpg",
+      "1436769/2.jpg",
+      "1436769/3.jpg",
+      "1436769/4.jpg",
+      "1436769/5.jpg",
+      "1436769/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1436769/thumb_0.jpg",
+      "1436769/thumb_1.jpg",
+      "1436769/thumb_2.jpg",
+      "1436769/thumb_3.jpg",
+      "1436769/thumb_4.jpg",
+      "1436769/thumb_5.jpg",
+      "1436769/thumb_6.jpg"
+    ],
+    "metaTitle": "Ford Ranger XLT 2011",
+    "metaDescription": "Ford Ranger XLT seminovo, Diesel, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "3.0 TDi 4x4",
+    "name": "Ford Ranger XLT"
+  },
+  {
+    "shopcarId": "1536809",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/jeep/renegade-longitude-1-8-16v/15-15/1536809",
+    "brand": "Jeep",
+    "model": "Renegade",
+    "version": "Longitude",
+    "category": "SUV",
+    "yearManufacture": 2015,
+    "yearModel": 2015,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.8",
+    "color": "Branca",
+    "price": 63000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol Xenon",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Sensor de Estacionamento",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1536809/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1536809/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1536809/0.jpg",
+      "1536809/1.jpg",
+      "1536809/2.jpg",
+      "1536809/3.jpg",
+      "1536809/4.jpg",
+      "1536809/5.jpg",
+      "1536809/6.jpg",
+      "1536809/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1536809/thumb_0.jpg",
+      "1536809/thumb_1.jpg",
+      "1536809/thumb_2.jpg",
+      "1536809/thumb_3.jpg",
+      "1536809/thumb_4.jpg",
+      "1536809/thumb_5.jpg",
+      "1536809/thumb_6.jpg",
+      "1536809/thumb_7.jpg"
+    ],
+    "metaTitle": "Jeep Renegade Longitude 2015",
+    "metaDescription": "Jeep Renegade Longitude seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.8 16v",
+    "name": "Jeep Renegade Longitude"
+  },
+  {
+    "shopcarId": "1551211",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/s10-high-country-2-8ctdi-16v-4x4-c-d/16-17/1551211",
+    "brand": "Chevrolet",
+    "model": "S10",
+    "version": "High Country",
+    "category": "Pickup",
+    "yearManufacture": 2016,
+    "yearModel": 2017,
+    "mileage": 167000,
+    "fuelType": "Diesel",
+    "transmission": "Automático",
+    "engineSize": "2.8",
+    "color": "Azul",
+    "price": 153900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Capota Marítima",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Estabilidade ESP",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Isofix",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Santo Antônio",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Chuva Parabrisa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Sensor de Estacionamento",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1551211/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1551211/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1551211/0.jpg",
+      "1551211/1.jpg",
+      "1551211/2.jpg",
+      "1551211/3.jpg",
+      "1551211/4.jpg",
+      "1551211/5.jpg",
+      "1551211/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1551211/thumb_0.jpg",
+      "1551211/thumb_1.jpg",
+      "1551211/thumb_2.jpg",
+      "1551211/thumb_3.jpg",
+      "1551211/thumb_4.jpg",
+      "1551211/thumb_5.jpg",
+      "1551211/thumb_6.jpg"
+    ],
+    "metaTitle": "Chevrolet S10 High Country 2017",
+    "metaDescription": "Chevrolet S10 High Country seminovo, Diesel, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.8 CTDi 4x4",
+    "name": "Chevrolet S10 High Country"
+  },
+  {
+    "shopcarId": "1592090",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/s10-ls-2-8ctdi-16v-4x4-c-d/22-23/1592090",
+    "brand": "Chevrolet",
+    "model": "S10",
+    "version": "LS",
+    "category": "Pickup",
+    "yearManufacture": 2022,
+    "yearModel": 2023,
+    "mileage": null,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "engineSize": "2.8",
+    "color": "Branca",
+    "price": 149900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1592090/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1592090/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1592090/0.jpg",
+      "1592090/1.jpg",
+      "1592090/2.jpg",
+      "1592090/3.jpg",
+      "1592090/4.jpg",
+      "1592090/5.jpg",
+      "1592090/6.jpg",
+      "1592090/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1592090/thumb_0.jpg",
+      "1592090/thumb_1.jpg",
+      "1592090/thumb_2.jpg",
+      "1592090/thumb_3.jpg",
+      "1592090/thumb_4.jpg",
+      "1592090/thumb_5.jpg",
+      "1592090/thumb_6.jpg",
+      "1592090/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet S10 LS 2023",
+    "metaDescription": "Chevrolet S10 LS seminovo, Diesel.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.8 CTDi 4x4",
+    "name": "Chevrolet S10 LS"
+  },
+  {
+    "shopcarId": "1584864",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/s10-ltz-2-5-16v-4x4-c-d/20-21/1584864",
+    "brand": "Chevrolet",
+    "model": "S10",
+    "version": "LTZ",
+    "category": "Pickup",
+    "yearManufacture": 2020,
+    "yearModel": 2021,
+    "mileage": 122000,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "2.5",
+    "color": "Branca",
+    "price": 155000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Engate/Rabicho",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1584864/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1584864/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1584864/0.jpg",
+      "1584864/1.jpg",
+      "1584864/2.jpg",
+      "1584864/3.jpg",
+      "1584864/4.jpg",
+      "1584864/5.jpg",
+      "1584864/6.jpg",
+      "1584864/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1584864/thumb_0.jpg",
+      "1584864/thumb_1.jpg",
+      "1584864/thumb_2.jpg",
+      "1584864/thumb_3.jpg",
+      "1584864/thumb_4.jpg",
+      "1584864/thumb_5.jpg",
+      "1584864/thumb_6.jpg",
+      "1584864/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet S10 LTZ 2021",
+    "metaDescription": "Chevrolet S10 LTZ seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.5 16v 4x4",
+    "name": "Chevrolet S10 LTZ"
+  },
+  {
+    "shopcarId": "1550613",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/s10-ltz-2-8ctdi-16v-4x4-c-d/18-19/1550613",
+    "brand": "Chevrolet",
+    "model": "S10",
+    "version": "LTZ",
+    "category": "Pickup",
+    "yearManufacture": 2018,
+    "yearModel": 2019,
+    "mileage": null,
+    "fuelType": "Diesel",
+    "transmission": "Automático",
+    "engineSize": "2.8",
+    "color": "Branca",
+    "price": 300000,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Capota Marítima",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Controle de Tração",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Farol de Neblina",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Isofix",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Tração 4X4",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1550613/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1550613/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1550613/0.jpg",
+      "1550613/1.jpg",
+      "1550613/2.jpg",
+      "1550613/3.jpg",
+      "1550613/4.jpg",
+      "1550613/5.jpg",
+      "1550613/6.jpg",
+      "1550613/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1550613/thumb_0.jpg",
+      "1550613/thumb_1.jpg",
+      "1550613/thumb_2.jpg",
+      "1550613/thumb_3.jpg",
+      "1550613/thumb_4.jpg",
+      "1550613/thumb_5.jpg",
+      "1550613/thumb_6.jpg",
+      "1550613/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet S10 LTZ 2019",
+    "metaDescription": "Chevrolet S10 LTZ seminovo, Diesel, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.8 CTDi 4x4",
+    "name": "Chevrolet S10 LTZ"
+  },
+  {
+    "shopcarId": "1506417",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/s10-rodeio-2-4-c-d/10-11/1506417",
+    "brand": "Chevrolet",
+    "model": "S10",
+    "version": "Rodeio",
+    "category": "Pickup",
+    "yearManufacture": 2010,
+    "yearModel": 2011,
+    "mileage": 160000,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "2.4",
+    "color": "Branca",
+    "price": 69900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Capota Marítima",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Navegador GPS",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1506417/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1506417/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1506417/0.jpg",
+      "1506417/1.jpg",
+      "1506417/2.jpg",
+      "1506417/3.jpg",
+      "1506417/4.jpg",
+      "1506417/5.jpg",
+      "1506417/6.jpg",
+      "1506417/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1506417/thumb_0.jpg",
+      "1506417/thumb_1.jpg",
+      "1506417/thumb_2.jpg",
+      "1506417/thumb_3.jpg",
+      "1506417/thumb_4.jpg",
+      "1506417/thumb_5.jpg",
+      "1506417/thumb_6.jpg",
+      "1506417/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet S10 Rodeio 2011",
+    "metaDescription": "Chevrolet S10 Rodeio seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.4",
+    "name": "Chevrolet S10 Rodeio"
+  },
+  {
+    "shopcarId": "1589672",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/nissan/sentra-advance-2-0-16v/23-24/1589672",
+    "brand": "Nissan",
+    "model": "Sentra",
+    "version": "Advance",
+    "category": "Sedã",
+    "yearManufacture": 2023,
+    "yearModel": 2024,
+    "mileage": null,
+    "fuelType": "Gasolina",
+    "transmission": "Automático",
+    "engineSize": "2.0",
+    "color": "Prata",
+    "price": 119990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Abertura Automática Porta Malas",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Acendimento Faróis Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Air Bags Laterais",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alerta de Colisão Frontal",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Apoio de Braço Central",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Estacionamento",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Assistente de Partida em Rampa",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco Ajuste Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Banco de Couro",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Chave Presencial",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Farol de Led",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Freios ABS",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Painel Digital",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Partida sem Chave",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Piloto Automático",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Retrovisor Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Rodas",
+        "checked": true,
+        "category": "exterior"
+      },
+      {
+        "name": "Start/Stop",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante Multifuncional",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1589672/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/8.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/9.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_8.jpg",
+      "/sema-veiculos-shopcar/imagens/1589672/thumb_9.jpg"
+    ],
+    "imagePaths": [
+      "1589672/0.jpg",
+      "1589672/1.jpg",
+      "1589672/2.jpg",
+      "1589672/3.jpg",
+      "1589672/4.jpg",
+      "1589672/5.jpg",
+      "1589672/6.jpg",
+      "1589672/7.jpg",
+      "1589672/8.jpg",
+      "1589672/9.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1589672/thumb_0.jpg",
+      "1589672/thumb_1.jpg",
+      "1589672/thumb_2.jpg",
+      "1589672/thumb_3.jpg",
+      "1589672/thumb_4.jpg",
+      "1589672/thumb_5.jpg",
+      "1589672/thumb_6.jpg",
+      "1589672/thumb_7.jpg",
+      "1589672/thumb_8.jpg",
+      "1589672/thumb_9.jpg"
+    ],
+    "metaTitle": "Nissan Sentra Advance 2024",
+    "metaDescription": "Nissan Sentra Advance seminovo, Gasolina, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "2.0 16v",
+    "name": "Nissan Sentra Advance"
+  },
+  {
+    "shopcarId": "1471113",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/gm-chevrolet/tracker-lt-1-8-16v/15-16/1471113",
+    "brand": "Chevrolet",
+    "model": "Tracker",
+    "version": "LT",
+    "category": "SUV",
+    "yearManufacture": 2015,
+    "yearModel": 2016,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Automático",
+    "engineSize": "1.8",
+    "color": "Roxa",
+    "price": 66990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Alarme",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Computador de Bordo",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Trava Elétrica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Volante com Regulagem",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1471113/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/7.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1471113/thumb_7.jpg"
+    ],
+    "imagePaths": [
+      "1471113/0.jpg",
+      "1471113/1.jpg",
+      "1471113/2.jpg",
+      "1471113/3.jpg",
+      "1471113/4.jpg",
+      "1471113/5.jpg",
+      "1471113/6.jpg",
+      "1471113/7.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1471113/thumb_0.jpg",
+      "1471113/thumb_1.jpg",
+      "1471113/thumb_2.jpg",
+      "1471113/thumb_3.jpg",
+      "1471113/thumb_4.jpg",
+      "1471113/thumb_5.jpg",
+      "1471113/thumb_6.jpg",
+      "1471113/thumb_7.jpg"
+    ],
+    "metaTitle": "Chevrolet Tracker LT 2016",
+    "metaDescription": "Chevrolet Tracker LT seminovo, Flex, automático.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.8 16v",
+    "name": "Chevrolet Tracker LT"
+  },
+  {
+    "shopcarId": "1535512",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/fiat/uno-attractive-1-4-4p/10-11/1535512",
+    "brand": "Fiat",
+    "model": "Uno",
+    "version": "Attractive",
+    "category": "Hatch",
+    "yearManufacture": 2010,
+    "yearModel": 2011,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.4",
+    "color": "Branca",
+    "price": 29990,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "MP3 Player",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Som CD",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1535512/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/6.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/7.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/8.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_6.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_7.jpg",
+      "/sema-veiculos-shopcar/imagens/1535512/thumb_8.jpg"
+    ],
+    "imagePaths": [
+      "1535512/0.jpg",
+      "1535512/1.jpg",
+      "1535512/2.jpg",
+      "1535512/3.jpg",
+      "1535512/4.jpg",
+      "1535512/5.jpg",
+      "1535512/6.jpg",
+      "1535512/7.jpg",
+      "1535512/8.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1535512/thumb_0.jpg",
+      "1535512/thumb_1.jpg",
+      "1535512/thumb_2.jpg",
+      "1535512/thumb_3.jpg",
+      "1535512/thumb_4.jpg",
+      "1535512/thumb_5.jpg",
+      "1535512/thumb_6.jpg",
+      "1535512/thumb_7.jpg",
+      "1535512/thumb_8.jpg"
+    ],
+    "metaTitle": "Fiat Uno Attractive 2011",
+    "metaDescription": "Fiat Uno Attractive seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.4",
+    "name": "Fiat Uno Attractive"
+  },
+  {
+    "shopcarId": "1595218",
+    "shopcarUrl": "https://www.shopcar.com.br/veiculos/fiat/uno-evolution-1-4-4p/15-15/1595218",
+    "brand": "Fiat",
+    "model": "Uno",
+    "version": "Evolution",
+    "category": "Hatch",
+    "yearManufacture": 2015,
+    "yearModel": 2015,
+    "mileage": null,
+    "fuelType": "Flex",
+    "transmission": "Manual",
+    "engineSize": "1.4",
+    "color": "Branca",
+    "price": 45900,
+    "doors": null,
+    "seats": null,
+    "features": [
+      {
+        "name": "Air Bag",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Ar Condicionado",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Ar Quente",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Câmera de Ré",
+        "checked": true,
+        "category": "seguranca"
+      },
+      {
+        "name": "Central Multimídia",
+        "checked": true,
+        "category": "multimidia"
+      },
+      {
+        "name": "Direção Hidráulica",
+        "checked": true,
+        "category": "conforto"
+      },
+      {
+        "name": "Vidro Elétrico",
+        "checked": true,
+        "category": "conforto"
+      }
+    ],
+    "licensePlateEnd": null,
+    "observations": "",
+    "highlights": "",
+    "images": [
+      "/sema-veiculos-shopcar/imagens/1595218/0.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/1.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/2.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/3.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/4.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/5.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/6.jpg"
+    ],
+    "imagesThumbnails": [
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_0.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_1.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_2.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_3.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_4.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_5.jpg",
+      "/sema-veiculos-shopcar/imagens/1595218/thumb_6.jpg"
+    ],
+    "imagePaths": [
+      "1595218/0.jpg",
+      "1595218/1.jpg",
+      "1595218/2.jpg",
+      "1595218/3.jpg",
+      "1595218/4.jpg",
+      "1595218/5.jpg",
+      "1595218/6.jpg"
+    ],
+    "imageThumbnailPaths": [
+      "1595218/thumb_0.jpg",
+      "1595218/thumb_1.jpg",
+      "1595218/thumb_2.jpg",
+      "1595218/thumb_3.jpg",
+      "1595218/thumb_4.jpg",
+      "1595218/thumb_5.jpg",
+      "1595218/thumb_6.jpg"
+    ],
+    "metaTitle": "Fiat Uno Evolution 2015",
+    "metaDescription": "Fiat Uno Evolution seminovo, Flex.",
+    "active": true,
+    "featured": false,
+    "motorization": "1.4",
+    "name": "Fiat Uno Evolution"
+  }
+]

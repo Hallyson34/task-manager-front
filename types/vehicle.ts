@@ -3,6 +3,8 @@ export interface BaseVehicle {
   // Informações Básicas
   brand: string; // Marca (ex: Volkswagen, Honda)
   model: string; // Modelo (ex: Nivus, Civic)
+  /** Nome exibido (Marca + Modelo + Versão ou texto livre); persistido no banco */
+  name?: string;
   version?: string; // Versão (ex: EX, LX, Sport)
   category: string; // Categoria (Sedã, Hatch, SUV, Pickup, Van, Conversível, Cupê)
   
@@ -21,7 +23,6 @@ export interface BaseVehicle {
   
   // Preço
   price: number;
-  acceptsTrade?: boolean; // Aceita troca
   
   // Imagens
   images: string[]; // URLs das imagens

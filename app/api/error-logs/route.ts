@@ -18,7 +18,7 @@ export async function GET(request: NextRequest) {
     const { searchParams } = request.nextUrl
     const filters = listErrorLogsFiltersSchema.parse({
       page: Number(searchParams.get('page')) || 1,
-      limit: Number(searchParams.get('limit')) || 50,
+      limit: Number(searchParams.get('limit')) || 100,
       severity: searchParams.get('severity') as any,
       errorType: searchParams.get('errorType') || undefined,
       resolved: searchParams.get('resolved') === 'true' ? true : searchParams.get('resolved') === 'false' ? false : undefined,

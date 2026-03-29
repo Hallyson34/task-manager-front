@@ -24,7 +24,7 @@ export async function GET(request: NextRequest) {
     const { searchParams } = request.nextUrl
     const filters = listUsersFiltersSchema.parse({
       page: Number(searchParams.get('page')) || 1,
-      limit: Number(searchParams.get('limit')) || 20,
+      limit: Number(searchParams.get('limit')) || 100,
       isAdmin: searchParams.get('isAdmin') === 'true' ? true : searchParams.get('isAdmin') === 'false' ? false : undefined,
       isActive: searchParams.get('isActive') === 'true' ? true : searchParams.get('isActive') === 'false' ? false : undefined,
       search: searchParams.get('search') || undefined,

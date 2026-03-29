@@ -11,14 +11,16 @@ import {
   Motorbike,
   Globe,
   Plus,
+  Upload,
 } from "lucide-react";
 import Link from "next/link";
+import { shopcarImportAllowed } from "@/lib/admin/shopcar-import-flags";
 
 interface AdminLayoutProps {
   children: ReactNode;
 }
 
-const navigation: {
+const navigationBase: {
   name: string;
   href: string;
   icon: typeof LayoutDashboard;
@@ -42,13 +44,32 @@ const navigation: {
     icon: Motorbike,
     createHref: "/admin/motorcycles/new",
   },
-  {
-    name: "Site Público",
-    href: "/",
-    icon: Globe,
-    openInNewTab: true,
-  },
 ];
+
+const navigation: typeof navigationBase = shopcarImportAllowed()
+  ? [
+      ...navigationBase,
+      {
+        name: "Import Shopcar",
+        href: "/admin/script",
+        icon: Upload,
+      },
+      {
+        name: "Site Público",
+        href: "/",
+        icon: Globe,
+        openInNewTab: true,
+      },
+    ]
+  : [
+      ...navigationBase,
+      {
+        name: "Site Público",
+        href: "/",
+        icon: Globe,
+        openInNewTab: true,
+      },
+    ];
 
 export default function AdminLayout({ children }: AdminLayoutProps) {
   const pathname = usePathname();

@@ -18,6 +18,10 @@ export default function VehicleCardAdmin({
 }: VehicleCardAdminProps) {
   const hasImage = vehicle.images?.length > 0 && vehicle.images[0];
   const mainImage = hasImage ? vehicle.images[0] : null;
+  const displayTitle =
+    vehicle.name?.trim() ||
+    `${vehicle.brand} ${vehicle.model}`.trim();
+  const showVersionLine = !vehicle.name?.trim() && vehicle.version;
 
   return (
     <div
@@ -32,16 +36,16 @@ export default function VehicleCardAdmin({
       }}
       className="bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl overflow-hidden hover:border-green-500/50 transition-all duration-300 group cursor-pointer"
     >
-      {/* Image ou fallback */}
-      <div className="relative h-48 bg-gray-800 overflow-hidden">
+      {/* Imagem 4:3, inteira visível (sem corte) */}
+      <div className="relative aspect-[4/3] w-full bg-gray-800 overflow-hidden">
         {mainImage ? (
           <img
             src={mainImage}
-            alt={`${vehicle.brand} ${vehicle.model}`}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            alt={displayTitle}
+            className="h-full w-full object-contain object-center transition-opacity duration-300 group-hover:opacity-95"
           />
         ) : (
-          <div className="w-full h-full flex flex-col items-center justify-center text-gray-500 gap-2">
+          <div className="flex h-full w-full flex-col items-center justify-center gap-2 text-gray-500">
             <Car className="h-14 w-14" strokeWidth={1.2} />
             <span className="text-sm">Sem imagem</span>
           </div>
@@ -71,9 +75,9 @@ export default function VehicleCardAdmin({
       <div className="p-4">
         {/* Title */}
         <h3 className="text-lg font-bold text-white mb-1 truncate">
-          {vehicle.brand} {vehicle.model}
+          {displayTitle}
         </h3>
-        {vehicle.version && (
+        {showVersionLine && (
           <p className="text-sm text-gray-400 mb-2 truncate">{vehicle.version}</p>
         )}
 

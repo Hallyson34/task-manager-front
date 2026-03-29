@@ -2,7 +2,7 @@
 
 import { useState, useEffect, FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { ArrowLeft, Save } from "lucide-react";
+import { ArrowLeft, Download, Save } from "lucide-react";
 import Link from "next/link";
 import { VehicleFeature, DEFAULT_CAR_FEATURES } from "../../../types/vehicle";
 import { BrandModelSelect } from "@/app/admin/components/car-form";
@@ -13,11 +13,26 @@ import { Checkbox } from "@/app/components/ui/Checkbox";
 import { Label } from "@/app/components/ui/Label";
 import { ImageUploader } from "@/app/components/ui/ImageUploader";
 import { uploadVehicleImages } from "@/lib/vehicle-images";
+import ImportShopcarModal, {
+  type ScrapedVehicle,
+} from "@/app/admin/components/ImportShopcarModal";
+import {
+  mapShopcarCategoryToForm,
+  mapShopcarColorToForm,
+  mergeShopcarFeaturesIntoForm,
+} from "@/lib/admin/map-shopcar-car-import";
+import { CAR_FORM_COLORS } from "@/lib/cars/car-form-colors";
 
-const CAR_COLORS = [
-  "Branco", "Preto", "Prata", "Cinza", "Vermelho", "Azul", "Verde",
-  "Laranja", "Amarelo", "Marrom", "Rosa", "Roxo", "Grafite", "Outra",
-] as const;
+function colorSelectValue(
+  color: string,
+  palette: readonly string[],
+): string | undefined {
+  if (!color.trim()) return undefined;
+  if (palette.includes(color)) return color;
+  return "Outra";
+}
+
+const CAR_COLORS = CAR_FORM_COLORS;
 
 interface CarFormProps {
   carId?: string;
@@ -30,6 +45,7 @@ export default function CarForm({ carId }: CarFormProps) {
   const [uploadProgress, setUploadProgress] = useState<string | null>(null);
   const [uploadError, setUploadError] = useState<string | null>(null);
   const [customColor, setCustomColor] = useState("");
+  const [shopcarImportOpen, setShopcarImportOpen] = useState(false);
 
   // Imagens: existentes (do servidor) + novos arquivos + índices removidos
   const [existingImageUrls, setExistingImageUrls] = useState<string[]>([]);
@@ -39,11 +55,16 @@ export default function CarForm({ carId }: CarFormProps) {
   const [removedIndices, setRemovedIndices] = useState<number[]>([]);
   const [newImageFiles, setNewImageFiles] = useState<File[]>([]);
 
+  /** Novo carro: nome segue marca/modelo/versão até o usuário editar o campo Nome. */
+  const [nameTouched, setNameTouched] = useState(() => Boolean(carId));
+
   // Form state
   const [formData, setFormData] = useState({
     // Informações Básicas
+    name: "",
     brand: "",
     model: "",
+    version: "",
     category: "",
     
     // Ano e Quilometragem (string para permitir campo vazio ao limpar)
@@ -100,6 +121,15 @@ export default function CarForm({ carId }: CarFormProps) {
     }
   }, [carId]);
 
+  useEffect(() => {
+    if (nameTouched) return;
+    const parts = [formData.brand, formData.model, formData.version]
+      .map((s) => (s ?? "").trim())
+      .filter(Boolean);
+    const built = parts.join(" ");
+    setFormData((prev) => (prev.name === built ? prev : { ...prev, name: built }));
+  }, [formData.brand, formData.model, formData.version, nameTouched]);
+
   const loadCarData = async () => {
     if (!carId) return;
     try {
@@ -111,8 +141,10 @@ export default function CarForm({ carId }: CarFormProps) {
       }
       const car = await response.json();
       setFormData({
+        name: car.name ?? "",
         brand: car.brand,
         model: car.model,
+        version: car.version ?? "",
         category: car.category || "",
         yearManufacture: car.yearManufacture != null ? String(car.yearManufacture) : "",
         yearModel: car.yearModel != null ? String(car.yearModel) : "",
@@ -218,6 +250,11 @@ export default function CarForm({ carId }: CarFormProps) {
       alert("Preencha todos os campos obrigatórios (Marca, Modelo e Categoria)");
       return;
     }
+    const nameTrimmed = formData.name.trim();
+    if (!nameTrimmed) {
+      alert("Informe o nome do carro (ou preencha Marca e Modelo para sugerir automaticamente).");
+      return;
+    }
     if (!formData.color || (formData.color === "Outra" && !resolvedColor)) {
       alert("Selecione uma cor ou, se for Outra, informe o nome da cor.");
       return;
@@ -270,6 +307,8 @@ export default function CarForm({ carId }: CarFormProps) {
 
       const carData = {
         ...formData,
+        name: nameTrimmed,
+        version: formData.version.trim() || null,
         color: resolvedColor,
         yearManufacture,
         yearModel,
@@ -277,7 +316,6 @@ export default function CarForm({ carId }: CarFormProps) {
         price,
         doors,
         seats,
-        acceptsTrade: false,
         features,
         images: imageUrls,
         imagesThumbnails: imageThumbnails,
@@ -321,6 +359,58 @@ export default function CarForm({ carId }: CarFormProps) {
     );
   };
 
+  const applyShopcarImport = (vehicle: ScrapedVehicle, imageFiles: File[]) => {
+    const { color, customColor: cc } = mapShopcarColorToForm(vehicle.color || "");
+    const category = mapShopcarCategoryToForm(vehicle.category || "");
+    const priceCents =
+      vehicle.price != null && vehicle.price > 0
+        ? String(Math.round(vehicle.price * 100))
+        : "";
+
+    setFormData({
+      name: (vehicle.name || "").trim(),
+      brand: vehicle.brand || "",
+      model: vehicle.model || "",
+      version: (vehicle.version || "").trim(),
+      category,
+      yearManufacture:
+        vehicle.yearManufacture != null ? String(vehicle.yearManufacture) : "",
+      yearModel: vehicle.yearModel != null ? String(vehicle.yearModel) : "",
+      mileage:
+        vehicle.mileage != null ? String(vehicle.mileage) : "",
+      fuelType: vehicle.fuelType || "Flex",
+      transmission: vehicle.transmission || "Manual",
+      engineSize: (vehicle.engineSize || "").trim(),
+      color: color || "Prata",
+      price: priceCents,
+      licensePlateEnd: (vehicle.licensePlateEnd || "").slice(0, 1),
+      doors:
+        vehicle.doors != null && vehicle.doors >= 2 && vehicle.doors <= 5
+          ? String(vehicle.doors)
+          : "4",
+      seats:
+        vehicle.seats != null && vehicle.seats >= 2 && vehicle.seats <= 9
+          ? String(vehicle.seats)
+          : "5",
+      observations: (vehicle.observations || "").trim(),
+      highlights: (vehicle.highlights || "").trim(),
+      active: vehicle.active ?? true,
+      featured: vehicle.featured ?? false,
+    });
+    setCustomColor(cc);
+    setNameTouched(true);
+    setFeatures((prev) =>
+      mergeShopcarFeaturesIntoForm(prev, vehicle.features || []),
+    );
+    setExistingImageUrls([]);
+    setExistingThumbUrls([]);
+    setExistingFullPaths([]);
+    setExistingThumbPaths([]);
+    setRemovedIndices([]);
+    setNewImageFiles(imageFiles);
+    setUploadError(null);
+  };
+
   const existingImageSlots = existingImageUrls
     .map((url, sourceIndex) => ({ url, sourceIndex }))
     .filter(({ sourceIndex }) => !removedIndices.includes(sourceIndex));
@@ -344,22 +434,38 @@ export default function CarForm({ carId }: CarFormProps) {
 
   return (
     <div className="max-w-5xl mx-auto space-y-6">
+      <ImportShopcarModal
+        open={shopcarImportOpen}
+        onOpenChange={setShopcarImportOpen}
+        onApply={applyShopcarImport}
+      />
+
       {/* Header */}
-      <div className="flex items-center gap-4">
-        <Link
-          href="/admin/cars"
-          className="p-2 hover:bg-gray-800 rounded-lg transition-colors"
-        >
-          <ArrowLeft className="h-6 w-6 text-gray-400" />
-        </Link>
-        <div>
-          <h1 className="text-3xl md:text-4xl font-bold text-white">
-            {carId ? "Editar Carro" : "Novo Carro"}
-          </h1>
-          <p className="text-gray-400 mt-1">
-            Preencha os dados do veículo
-          </p>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-center gap-4">
+          <Link
+            href="/admin/cars"
+            className="p-2 hover:bg-gray-800 rounded-lg transition-colors"
+          >
+            <ArrowLeft className="h-6 w-6 text-gray-400" />
+          </Link>
+          <div>
+            <h1 className="text-3xl md:text-4xl font-bold text-white">
+              {carId ? "Editar Carro" : "Novo Carro"}
+            </h1>
+            <p className="text-gray-400 mt-1">
+              Preencha os dados do veículo
+            </p>
+          </div>
         </div>
+        <button
+          type="button"
+          onClick={() => setShopcarImportOpen(true)}
+          className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-green-500/40 bg-green-500/10 px-4 py-2.5 text-sm font-medium text-green-400 transition-colors hover:bg-green-500/20"
+        >
+          <Download className="h-4 w-4 shrink-0" />
+          Importar do Shopcar
+        </button>
       </div>
 
       {/* Form */}
@@ -401,14 +507,24 @@ export default function CarForm({ carId }: CarFormProps) {
             </div>
 
             <div>
+              <Label className="mb-2 block">Versão</Label>
+              <Input
+                value={formData.version}
+                onChange={(e) =>
+                  setFormData((prev) => ({ ...prev, version: e.target.value }))
+                }
+                placeholder="Ex.: EXL, Touring, Highline, LTZ, etc."
+              />
+            </div>
+
+            <div className="md:col-span-2">
               <Label className="mb-2 block"><span className="font-semibold">Cor *</span></Label>
               <Select
-                value={CAR_COLORS.includes(formData.color as any) ? formData.color : "Outra"}
+                value={colorSelectValue(formData.color, CAR_COLORS)}
                 onValueChange={(value) => {
                   setFormData({ ...formData, color: value });
                   if (value !== "Outra") setCustomColor("");
                 }}
-                required
               >
                 <SelectTrigger>
                   <SelectValue placeholder="Selecione a cor..." />
@@ -431,6 +547,24 @@ export default function CarForm({ carId }: CarFormProps) {
               )}
             </div>
           </div>
+        </div>
+
+        <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-6">
+          <Label className="mb-2 block">
+            <span className="font-semibold">Nome do Anúncio *</span>
+            <span className="text-gray-500 font-normal ml-2">
+              (sugerido: Marca + Modelo + Versão)
+            </span>
+          </Label>
+          <Input
+            value={formData.name}
+            onChange={(e) => {
+              setNameTouched(true);
+              setFormData((prev) => ({ ...prev, name: e.target.value }));
+            }}
+            placeholder="Ex.: Honda Civic EXL"
+            className="text-base"
+          />
         </div>
 
         {/* Ano e Quilometragem */}
@@ -499,6 +633,7 @@ export default function CarForm({ carId }: CarFormProps) {
                   <SelectItem value="Diesel">Diesel</SelectItem>
                   <SelectItem value="Elétrico">Elétrico</SelectItem>
                   <SelectItem value="Híbrido">Híbrido</SelectItem>
+                  <SelectItem value="GNV">GNV</SelectItem>
                 </SelectContent>
               </Select>
             </div>

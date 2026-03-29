@@ -1,4 +1,4 @@
-import MotorcycleForm from "@/app/admin/components/MotorcycleForm";
+import MotorcycleFormClient from "@/app/admin/components/MotorcycleFormClient";
 
 interface EditMotorcyclePageProps {
   params: Promise<{ id: string }>;
@@ -6,5 +6,5 @@ interface EditMotorcyclePageProps {
 
 export default async function EditMotorcyclePage({ params }: EditMotorcyclePageProps) {
   const { id } = await params;
-  return <MotorcycleForm motorcycleId={id} />;
+  return <MotorcycleFormClient motorcycleId={id} />;
 }

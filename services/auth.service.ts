@@ -1,57 +1,53 @@
 // services/auth.service.ts
 import { createClient } from '@/lib/supabase/client'
-import { prisma } from '@/lib/prisma'
-import type { LoginCredentials, SignupData, AuthResponse, UserProfile } from '../types/auth'
+import type { LoginCredentials, SignupData, AuthResponse } from '../types/auth'
 
 class AuthService {
   private supabase = createClient()
 
   /**
-   * Login com email e senha
+   * Login via API do servidor (cookies HttpOnly + perfil Prisma).
+   * Não usar signInWithPassword no browser: evita duplicar fluxo e mantém Prisma só no servidor.
    */
   async login(credentials: LoginCredentials): Promise<AuthResponse> {
     try {
-      const { data, error } = await this.supabase.auth.signInWithPassword({
-        email: credentials.email,
-        password: credentials.password,
+      const res = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'include',
+        body: JSON.stringify({
+          email: credentials.email,
+          password: credentials.password,
+        }),
       })
 
-      if (error) {
+      const data = (await res.json()) as AuthResponse & { error?: string }
+
+      if (res.status === 429) {
         return {
           success: false,
-          error: this.translateError(error.message),
+          error: data.error ?? 'Muitas tentativas. Tente novamente mais tarde.',
         }
       }
 
-      if (!data.user) {
+      if (!res.ok) {
         return {
           success: false,
-          error: 'Erro ao fazer login',
+          error: data.error ?? 'Email ou senha incorretos',
         }
       }
 
-      // Busca perfil do usuário no Prisma
-      const userProfile = await this.getUserProfile(data.user.id)
-
-      if (!userProfile) {
+      if (!data.success || !data.user) {
         return {
           success: false,
-          error: 'Perfil de usuário não encontrado',
-        }
-      }
-
-      if (!userProfile.isActive) {
-        await this.logout()
-        return {
-          success: false,
-          error: 'Usuário inativo. Entre em contato com o administrador.',
+          error: data.error ?? 'Erro ao fazer login',
         }
       }
 
       return {
         success: true,
-        message: 'Login realizado com sucesso',
-        user: userProfile,
+        message: data.message ?? 'Login realizado com sucesso',
+        user: data.user,
       }
     } catch (error) {
       console.error('Login error:', error)
@@ -184,39 +180,6 @@ class AuthService {
   async getCurrentUser() {
     const { data } = await this.supabase.auth.getUser()
     return data.user
-  }
-
-  /**
-   * Buscar perfil do usuário no Prisma
-   */
-  private async getUserProfile(userId: string): Promise<UserProfile | null> {
-    try {
-      const user = await prisma.user.findUnique({
-        where: { id: userId },
-        select: {
-          id: true,
-          email: true,
-          name: true,
-          isAdmin: true,
-          isActive: true,
-          phone: true,
-          avatarUrl: true,
-          createdAt: true,
-          updatedAt: true,
-        },
-      })
-
-      return user
-        ? {
-            ...user,
-            phone: user.phone ?? undefined,
-            avatarUrl: user.avatarUrl ?? undefined,
-          }
-        : null
-    } catch (error) {
-      console.error('Error fetching user profile:', error)
-      return null
-    }
   }
 
   /**

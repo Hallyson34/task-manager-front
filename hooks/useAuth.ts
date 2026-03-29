@@ -83,6 +83,8 @@ export function useAuth(): UseAuthReturn {
 
       if (result.success && result.user) {
         setUser(result.user)
+        const session = await authService.getSession()
+        setSupabaseUser(session?.user ?? null)
         return true
       }
 

@@ -13,7 +13,7 @@ export default function CarsListPage() {
   const [filteredCars, setFilteredCars] = useState<Car[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState("");
-  const [filterActive, setFilterActive] = useState<"all" | "active" | "inactive">("all");
+  const [filterActive, setFilterActive] = useState<"all" | "active" | "inactive">("active");
   const router = useRouter();
 
   useEffect(() => {
@@ -27,7 +27,7 @@ export default function CarsListPage() {
   const loadCars = async () => {
     try {
       setLoading(true);
-      const response = await fetch("/api/cars");
+      const response = await fetch("/api/cars?limit=100");
       const data = await response.json();
       const list = Array.isArray(data) ? data : (data?.data ?? []);
       setCars(list);
@@ -48,6 +48,7 @@ export default function CarsListPage() {
       const term = searchTerm.toLowerCase();
       filtered = filtered.filter(
         (car) =>
+          car.name?.toLowerCase().includes(term) ||
           car.brand.toLowerCase().includes(term) ||
           car.model.toLowerCase().includes(term) ||
           car.version?.toLowerCase().includes(term)
@@ -210,7 +211,7 @@ export default function CarsListPage() {
               ? "Tente ajustar os filtros de busca"
               : "Comece adicionando seu primeiro carro"}
           </p>
-          {!searchTerm && filterActive === "all" && (
+          {!searchTerm && filterActive !== "inactive" && (
             <Link
               href="/admin/cars/new"
               className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white font-semibold rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all"
@@ -227,6 +228,7 @@ export default function CarsListPage() {
               ...car,
               type: "car" as const,
               price: Number(car.price),
+              name: car.name ?? undefined,
               version: car.version ?? undefined,
               engineSize: car.engineSize ?? undefined,
               observations: car.observations ?? undefined,

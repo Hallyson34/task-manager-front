@@ -21,6 +21,7 @@ interface VehicleCardListProps {
     id: string;
     brand: string;
     model: string;
+    name?: string;
     version?: string;
     yearModel: number;
     price: number | string;
@@ -189,6 +190,11 @@ export function VehicleCardList({ vehicle, type }: VehicleCardListProps) {
   const detailLink =
     type === "car" ? `/carros/${vehicle.slug}` : `/motos/${vehicle.slug}`;
 
+  const displayTitle =
+    vehicle.name?.trim() ||
+    `${vehicle.brand} ${vehicle.model}`.trim();
+  const showVersionLine = !vehicle.name?.trim() && vehicle.version;
+
   /* --- Arrow click (stop propagation so Link doesn't fire) --- */
   const arrowClick = (e: React.MouseEvent, dir: -1 | 1) => {
     e.preventDefault();
@@ -218,7 +224,7 @@ export function VehicleCardList({ vehicle, type }: VehicleCardListProps) {
         role="link"
         tabIndex={0}
         className="relative aspect-[4/3] overflow-hidden cursor-pointer select-none bg-zinc-950 outline-none focus-visible:ring-2 focus-visible:ring-green-500/50 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950 rounded-t-xl"
-        aria-label={`Ver detalhes: ${vehicle.brand} ${vehicle.model}`}
+        aria-label={`Ver detalhes: ${displayTitle}`}
         onClick={onImageAreaClick}
         onKeyDown={onImageAreaKeyDown}
         onTouchStart={onTouchStart}
@@ -242,7 +248,7 @@ export function VehicleCardList({ vehicle, type }: VehicleCardListProps) {
               {loadedImages.has(i) || i === 0 ? (
                 <Image
                   src={img}
-                  alt={`${vehicle.brand} ${vehicle.model} – Foto ${i + 1}`}
+                  alt={`${displayTitle} – Foto ${i + 1}`}
                   fill
                   className="object-contain"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
@@ -340,15 +346,15 @@ export function VehicleCardList({ vehicle, type }: VehicleCardListProps) {
         {/* Title row */}
         <div className="flex items-start justify-between gap-2 mb-0.5">
           <h3 className="font-bold text-white text-sm leading-tight line-clamp-1">
-            {vehicle.brand} {vehicle.model}
+            {displayTitle}
           </h3>
           <span className="text-[11px] text-zinc-500 whitespace-nowrap flex-shrink-0 tabular-nums">
             {vehicle.yearModel}
           </span>
         </div>
 
-        {/* Version */}
-        {vehicle.version && (
+        {/* Version (só se o título não for o nome completo já salvo) */}
+        {showVersionLine && (
           <p className="text-[11px] text-zinc-500 line-clamp-1 mb-1.5">
             {vehicle.version}
           </p>

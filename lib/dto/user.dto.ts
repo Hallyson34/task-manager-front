@@ -19,7 +19,7 @@ export const updateUserSchema = z.object({
 
 export const listUsersFiltersSchema = z.object({
   page: z.number().min(1).default(1),
-  limit: z.number().min(1).max(100).default(20),
+  limit: z.number().min(1).max(100).default(100),
   isAdmin: z.boolean().optional(),
   isActive: z.boolean().optional(),
   search: z.string().optional(), // Busca em name ou email

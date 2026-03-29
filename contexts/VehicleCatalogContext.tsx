@@ -17,7 +17,7 @@ const FEATURED_QUERY =
 
 /** Primeira página da listagem pública (igual /carros e /motos sem filtros). */
 const LIST_PAGE1_QUERY =
-  "page=1&limit=20&active=true&sortBy=createdAt&sortOrder=desc";
+  "page=1&limit=100&active=true&sortBy=createdAt&sortOrder=desc";
 
 export type CatalogPagination = {
   page: number;

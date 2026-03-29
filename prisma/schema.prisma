@@ -58,6 +58,8 @@ model Car {
   brand    String  @db.VarChar(100)
   model    String  @db.VarChar(100)
   version  String? @db.VarChar(100)
+  /** Nome exibido (ex.: Marca + Modelo + Versão); editável no admin */
+  name     String  @db.VarChar(255)
   category String  @db.VarChar(50)
   
   // ========== Ano e Quilometragem ==========
@@ -73,9 +75,8 @@ model Car {
   // ========== Aparência ==========
   color String @db.VarChar(50)
   
-  // ========== Preço e Negociação ==========
-  price        Decimal @db.Decimal(10, 2)
-  acceptsTrade Boolean @default(false)
+  // ========== Preço ==========
+  price Decimal @db.Decimal(10, 2)
   
   // ========== Características ==========
   doors Int @default(4) @db.SmallInt
@@ -173,9 +174,8 @@ model Motorcycle {
   // ========== Aparência ==========
   color String @db.VarChar(50)
   
-  // ========== Preço e Negociação ==========
-  price        Decimal @db.Decimal(10, 2)
-  acceptsTrade Boolean @default(false)
+  // ========== Preço ==========
+  price Decimal @db.Decimal(10, 2)
   
   // ========== Opcionais (JSON) ==========
   // Estrutura: [{ category: "segurança", name: "ABS" }, ...]

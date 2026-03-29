@@ -25,6 +25,7 @@ export interface Vehicle {
   id: string;
   brand: string;
   model: string;
+  name?: string;
   version?: string;
   yearModel: number;
   price: number | string;
@@ -111,13 +112,18 @@ function FeaturedCard({
   const price = fmtPrice(vehicle.price);
   const image = vehicle.images?.[0] || "/logo.png";
 
+  const displayTitle =
+    vehicle.name?.trim() ||
+    `${vehicle.brand} ${vehicle.model}`.trim();
+  const showVersionLine = !vehicle.name?.trim() && vehicle.version;
+
   const waMsg = encodeURIComponent(
-    `Olá! Vi ${type === "car" ? "o" : "a"} ${vehicle.brand} ${vehicle.model} ${vehicle.yearModel} em destaque no site e tenho interesse!`,
+    `Olá! Vi ${type === "car" ? "o" : "a"} ${displayTitle} ${vehicle.yearModel} em destaque no site e tenho interesse!`,
   );
   const waUrl = `https://wa.me/${whatsappNumber}?text=${waMsg}`;
 
   return (
-    <div className="group relative flex h-full w-[320px] shrink-0 flex-col sm:w-[380px] lg:w-[420px] rounded-xl border border-zinc-800/50 bg-zinc-900/60 overflow-hidden transition-all duration-300 hover:border-green-500/40 hover:shadow-xl hover:shadow-green-500/10">
+    <div className="group relative flex h-full w-[280px] shrink-0 flex-col sm:w-[320px] lg:w-[360px] rounded-xl border border-zinc-800/50 bg-zinc-900/60 overflow-hidden transition-all duration-300 hover:border-green-500/40 hover:shadow-xl hover:shadow-green-500/10">
       <Link
         href={detailLink}
         className="relative block shrink-0 cursor-pointer overflow-hidden"
@@ -128,10 +134,10 @@ function FeaturedCard({
           )}
           <Image
             src={image}
-            alt={`${vehicle.brand} ${vehicle.model}`}
+            alt={displayTitle}
             fill
             className="object-contain transition-transform duration-500 group-hover:scale-105"
-            sizes="(max-width: 640px) 280px, (max-width: 1024px) 320px, 360px"
+            sizes="(max-width: 640px) 260px, (max-width: 1024px) 300px, 340px"
             onLoad={() => setImageLoaded(true)}
           />
 
@@ -174,13 +180,13 @@ function FeaturedCard({
         </div>
       </Link>
 
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
         <div className="space-y-2">
           <Link href={detailLink} className="block cursor-pointer">
-            <h3 className="line-clamp-2 text-lg font-bold leading-tight text-white transition-colors group-hover:text-green-500">
-              {vehicle.brand} {vehicle.model}
+            <h3 className="line-clamp-2 text-base font-bold leading-tight text-white transition-colors group-hover:text-green-500 sm:text-lg">
+              {displayTitle}
             </h3>
-            {vehicle.version ? (
+            {showVersionLine ? (
               <p className="mt-0.5 line-clamp-1 text-xs text-zinc-500">
                 {vehicle.version}
               </p>
@@ -193,7 +199,7 @@ function FeaturedCard({
           ) : null}
         </div>
 
-        <p className="mt-auto pt-3 text-2xl font-extrabold text-green-500">
+        <p className="mt-auto pt-3 text-xl font-extrabold text-green-500 sm:text-2xl">
           {price}
         </p>
 
@@ -235,11 +241,11 @@ function FeaturedCard({
 function FeaturedCardSkeleton({ index }: { index: number }) {
   return (
     <div
-      className="flex h-full w-[320px] shrink-0 flex-col rounded-xl border border-zinc-800/50 bg-zinc-900/60 animate-pulse sm:w-[380px] lg:w-[420px]"
+      className="flex h-full w-[280px] shrink-0 flex-col rounded-xl border border-zinc-800/50 bg-zinc-900/60 animate-pulse sm:w-[320px] lg:w-[360px]"
       style={{ animationDelay: `${index * 80}ms` }}
     >
       <div className="aspect-[4/3] shrink-0 bg-zinc-900" />
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
         <div className="space-y-2">
           <div className="h-5 w-3/4 rounded bg-zinc-800" />
           <div className="h-3.5 w-1/2 rounded bg-zinc-800" />
@@ -396,7 +402,7 @@ export default function FeaturedSlider({
   const [hasError, setHasError] = useState(false);
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
-  const [canScrollRight, setCanScrollRight] = useState(true);
+  const [canScrollRight, setCanScrollRight] = useState(false);
 
   const apiEndpoint = type === "car" ? "/api/cars" : "/api/motorcycles";
   const listingHref = type === "car" ? "/carros" : "/motos";
@@ -437,32 +443,46 @@ export default function FeaturedSlider({
   }, [prefetchedVehicles, fetchVehicles]);
   const filteredVehicles = vehicles;
 
-  /* --- Scroll boundaries --- */
+  /* --- Scroll boundaries (epsilon p/ subpixel; maxScroll<=0 = tudo visível) --- */
   const checkScroll = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
-    setCanScrollLeft(el.scrollLeft > 10);
-    setCanScrollRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 10);
+    const { scrollLeft, scrollWidth, clientWidth } = el;
+    const maxScroll = Math.max(0, scrollWidth - clientWidth);
+    if (maxScroll <= 1) {
+      setCanScrollLeft(false);
+      setCanScrollRight(false);
+      return;
+    }
+    const eps = 2;
+    setCanScrollLeft(scrollLeft > eps);
+    setCanScrollRight(scrollLeft < maxScroll - eps);
   }, []);
 
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
-    checkScroll();
+    const run = () => requestAnimationFrame(() => checkScroll());
+    run();
     el.addEventListener("scroll", checkScroll, { passive: true });
     window.addEventListener("resize", checkScroll);
+    const ro = new ResizeObserver(run);
+    ro.observe(el);
+    const inner = el.firstElementChild;
+    if (inner) ro.observe(inner);
     return () => {
       el.removeEventListener("scroll", checkScroll);
       window.removeEventListener("resize", checkScroll);
+      ro.disconnect();
     };
-  }, [checkScroll, filteredVehicles]);
+  }, [checkScroll, filteredVehicles, isLoading]);
 
   const scroll = useCallback((direction: "left" | "right") => {
     const el = scrollRef.current;
     if (!el) return;
     const firstItem = el.querySelector("[data-slider-item]");
-    const cardWidth = firstItem?.getBoundingClientRect().width ?? 320;
-    const amount = (cardWidth + 20) * (direction === "left" ? -1 : 1);
+    const cardWidth = firstItem?.getBoundingClientRect().width ?? 280;
+    const amount = (cardWidth + 24) * (direction === "left" ? -1 : 1);
     el.scrollBy({ left: amount, behavior: "smooth" });
   }, []);
 
@@ -483,22 +503,21 @@ export default function FeaturedSlider({
         <div className="relative">
           {/* Fade edges */}
           {canScrollLeft && (
-            <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none" />
+            <div className="pointer-events-none absolute bottom-0 left-0 top-0 z-10 w-16 bg-gradient-to-r from-black to-transparent" />
           )}
           {canScrollRight && (
-            <div className="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none" />
+            <div className="pointer-events-none absolute bottom-0 right-0 top-0 z-10 w-16 bg-gradient-to-l from-black to-transparent" />
           )}
 
           {/* Cards track */}
           <div
             ref={scrollRef}
-            className="overflow-x-auto px-1 pb-4 scroll-smooth"
+            className="overflow-x-auto scroll-smooth px-4 pb-4 sm:px-6 md:px-8 lg:px-10 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             style={{
-              scrollbarWidth: "none",
               scrollSnapType: "x mandatory",
             }}
           >
-            <div className="flex w-max min-w-full items-stretch justify-center gap-5">
+            <div className="flex w-max min-w-full items-stretch justify-start gap-6 md:gap-7">
               {isLoading &&
                 Array.from({ length: 4 }).map((_, i) => (
                   <div

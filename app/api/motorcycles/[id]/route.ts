@@ -60,7 +60,7 @@ export async function PATCH(
       return NextResponse.json({ error: 'Não autenticado' }, { status: 401 })
     }
 
-    const body = await request.json()
+    const body = (await request.json()) as Record<string, unknown>
     const validation = updateMotorcycleSchema.safeParse(body)
 
     if (!validation.success) {
@@ -80,13 +80,19 @@ export async function PATCH(
     }
 
     const data = validation.data
+    const requestedKeys = new Set(
+      Object.keys(body).filter((k) => k !== 'id'),
+    )
+
+    const patchData: Record<string, unknown> = { updatedById: user.id }
+    for (const key of requestedKeys) {
+      if (!Object.prototype.hasOwnProperty.call(data, key)) continue
+      patchData[key] = (data as Record<string, unknown>)[key]
+    }
 
     const motoAfter = await prisma.motorcycle.update({
       where: { id },
-      data: {
-        ...data,
-        updatedById: user.id,
-      },
+      data: patchData as any,
     })
 
     await createAuditLog({

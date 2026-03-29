@@ -16,8 +16,10 @@
     "Palio Weekend": "Hatch",
     "Pulse": "SUV",
     "Punto": "Hatch",
+    "Scudo": "Van",
     "Siena": "Sedã",
     "Strada": "Pickup",
+    "Titano": "Pickup",
     "Toro": "Pickup",
     "Uno": "Hatch"
   },
@@ -26,20 +28,17 @@
     "Fox": "Hatch",
     "Gol": "Hatch",
     "Golf": "Hatch",
-    "Golf GTI": "Hatch",
     "ID.4": "SUV",
     "Jetta": "Sedã",
     "Kombi": "Van",
     "Nivus": "SUV",
-    "Novo Polo": "Hatch",
-    "Novo Virtus": "Sedã",
     "Passat": "Sedã",
     "Polo": "Hatch",
-    "Polo Track": "Hatch",
     "Saveiro": "Pickup",
     "SpaceFox": "Hatch",
     "T-Cross": "SUV",
     "Taos": "SUV",
+    "Tera": "SUV",
     "Tiguan": "SUV",
     "Virtus": "Sedã",
     "Voyage": "Sedã"
@@ -61,6 +60,7 @@
     "Onix Plus": "Sedã",
     "Prisma": "Sedã",
     "S10": "Pickup",
+    "Silverado": "Pickup",
     "Spark EUV": "SUV",
     "Spin": "Van",
     "Tracker": "SUV",
@@ -75,7 +75,10 @@
     "HB20S": "Sedã",
     "HB20X": "Hatch",
     "i30": "Hatch",
+    "Ioniq 5": "SUV",
     "ix35": "SUV",
+    "Kona": "SUV",
+    "Palisade": "SUV",
     "Santa Fe": "SUV",
     "Tucson": "SUV",
     "Veloster": "Cupê",
@@ -90,12 +93,14 @@
     "Etios": "Hatch",
     "Etios Sedan": "Sedã",
     "Fielder": "Hatch",
+    "GR Yaris": "Hatch",
     "Hilux": "Pickup",
     "Land Cruiser Prado": "SUV",
     "Prius": "Sedã",
     "RAV4": "SUV",
     "SW4": "SUV",
     "Yaris": "Hatch",
+    "Yaris Cross": "SUV",
     "Yaris Sedan": "Sedã"
   },
   "Honda": {
@@ -111,6 +116,7 @@
     "ZR-V": "SUV"
   },
   "Renault": {
+    "Boreal": "SUV",
     "Captur": "SUV",
     "Clio": "Hatch",
     "Duster": "SUV",
@@ -127,8 +133,10 @@
     "Symbol": "Sedã"
   },
   "Ford": {
+    "Bronco Sport": "SUV",
     "EcoSport": "SUV",
     "Edge": "SUV",
+    "F-150": "Pickup",
     "F-250": "Pickup",
     "Fiesta": "Hatch",
     "Focus": "Hatch",
@@ -143,6 +151,7 @@
     "Transit": "Van"
   },
   "Jeep": {
+    "Avenger": "SUV",
     "Cherokee": "SUV",
     "Commander": "SUV",
     "Compass": "SUV",
@@ -152,6 +161,7 @@
   },
   "Nissan": {
     "Frontier": "Pickup",
+    "Kait": "SUV",
     "Kicks": "SUV",
     "Leaf": "Hatch",
     "March": "Hatch",
@@ -175,23 +185,40 @@
   "Caoa Chery": {
     "Arrizo 5": "Sedã",
     "Arrizo 6": "Sedã",
+    "Arrizo 6 Pro": "Sedã",
     "Celer": "Sedã",
     "QQ": "Hatch",
     "Tiggo 2": "SUV",
     "Tiggo 3X": "SUV",
     "Tiggo 5X": "SUV",
+    "Tiggo 5X Pro": "SUV",
     "Tiggo 7": "SUV",
     "Tiggo 7 Pro": "SUV",
+    "Tiggo 7 Sport": "SUV",
     "Tiggo 8": "SUV",
     "Tiggo 8 Pro": "SUV",
     "Tiggo 9": "SUV"
   },
+  "CAOA Changan": {
+    "Uni-T": "SUV",
+    "CS55 Plus": "SUV",
+    "CS75 Plus": "SUV"
+  },
+  "CAOA Avatr": {
+    "11": "SUV",
+    "12": "Sedã"
+  },
   "GWM": {
     "Haval H6": "SUV",
     "Haval H6 GT": "SUV",
+    "Haval H9": "SUV",
     "Haval Jolion": "SUV",
     "Ora 03": "Hatch",
-    "Tank 300": "SUV"
+    "Poer P30": "Pickup",
+    "Poer P500": "Pickup",
+    "Tank 300": "SUV",
+    "Tank 700": "SUV",
+    "Wey 07": "SUV"
   },
   "Kia": {
     "Carnival": "Van",
@@ -393,16 +420,22 @@
     "T8 Hunter": "Pickup"
   },
   "Omoda": {
+    "4": "SUV",
     "5": "SUV",
     "E5": "SUV",
     "7": "SUV"
   },
   "Jaecoo": {
-    "7": "SUV"
+    "5": "SUV",
+    "7": "SUV",
+    "8": "SUV"
   },
   "GAC": {
     "Aion ES": "Sedã",
+    "Aion V": "SUV",
     "Aion Y": "SUV",
+    "Aion UT": "SUV",
+    "GS3": "SUV",
     "GS4": "SUV"
   },
   "Geely": {
@@ -411,7 +444,34 @@
   },
   "Zeekr": {
     "001": "Sedã",
+    "X": "SUV",
     "7X": "SUV"
+  },
+  "Leapmotor": {
+    "B10": "SUV",
+    "C10": "SUV"
+  },
+  "Neta": {
+    "Aya": "Hatch"
+  },
+  "MG": {
+    "MG4": "Hatch",
+    "S5": "SUV",
+    "Cyberster": "Conversível"
+  },
+  "Jetour": {
+    "S06": "SUV",
+    "T1": "SUV",
+    "T2": "SUV"
+  },
+  "Denza": {
+    "B5": "SUV",
+    "Z9 GT": "Sedã",
+    "D9": "Van"
+  },
+  "Foton": {
+    "Tunland V7": "Pickup",
+    "Tunland V9": "Pickup"
   },
   "Dodge": {
     "Challenger": "Cupê",

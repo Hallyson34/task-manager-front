@@ -1,9 +1,43 @@
 // app/api/cars/route.ts
 import { NextRequest, NextResponse } from 'next/server'
+import { Prisma } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
 import { createClientServer } from '../../../lib/supabase/server'
-import { createCarSchema, listCarsFiltersSchema } from '../../../lib/dto/car.dto'
-import { generateSlug, randomFourDigitSuffix, withNumericSlugSuffix } from '../../../lib/seo'
+import {
+  createCarSchema,
+  listCarsFiltersSchema,
+  resolveCarDisplayName,
+} from '../../../lib/dto/car.dto'
+import { createUniqueCarSlugGlobal } from '@/lib/cars/unique-car-slug'
+
+/** Select de listagem sem `name` (DB legado antes da migration da coluna). */
+const carListSelectBase = {
+  id: true,
+  brand: true,
+  model: true,
+  version: true,
+  category: true,
+  yearModel: true,
+  price: true,
+  mileage: true,
+  color: true,
+  fuelType: true,
+  transmission: true,
+  slug: true,
+  images: true,
+  highlights: true,
+  active: true,
+  sold: true,
+  featured: true,
+  viewCount: true,
+  createdAt: true,
+} as const
+
+const carListSelectWithName = { ...carListSelectBase, name: true as const }
+
+function isMissingDbColumnError(e: unknown): boolean {
+  return e instanceof Prisma.PrismaClientKnownRequestError && e.code === 'P2022'
+}
 
 /**
  * GET /api/cars - Listar carros com filtros
@@ -15,7 +49,7 @@ export async function GET(request: NextRequest) {
     // Parse e validação dos filtros
     const filters = listCarsFiltersSchema.parse({
       page: Number(searchParams.get('page')) || 1,
-      limit: Number(searchParams.get('limit')) || 20,
+      limit: Number(searchParams.get('limit')) || 100,
       brand: searchParams.get('brand') || undefined,
       model: searchParams.get('model') || undefined,
       yearMin: searchParams.get('yearMin') ? Number(searchParams.get('yearMin')) : undefined,
@@ -66,6 +100,7 @@ export async function GET(request: NextRequest) {
     // Busca textual
     if (filters.search) {
       where.OR = [
+        { name: { contains: filters.search, mode: 'insensitive' } },
         { brand: { contains: filters.search, mode: 'insensitive' } },
         { model: { contains: filters.search, mode: 'insensitive' } },
         { version: { contains: filters.search, mode: 'insensitive' } },
@@ -75,37 +110,41 @@ export async function GET(request: NextRequest) {
     // Paginação
     const skip = (filters.page - 1) * filters.limit
 
-    // Query
-    const [cars, total] = await Promise.all([
-      prisma.car.findMany({
-        where,
-        skip,
-        take: filters.limit,
-        orderBy: { [filters.sortBy]: filters.sortOrder },
-        select: {
-          id: true,
-          brand: true,
-          model: true,
-          version: true,
-          category: true,
-          yearModel: true,
-          price: true,
-          mileage: true,
-          color: true,
-          fuelType: true,
-          transmission: true,
-          slug: true,
-          images: true,
-          highlights: true,
-          active: true,
-          sold: true,
-          featured: true,
-          viewCount: true,
-          createdAt: true,
-        },
-      }),
-      prisma.car.count({ where }),
-    ])
+    const listArgs = {
+      where,
+      skip,
+      take: filters.limit,
+      orderBy: { [filters.sortBy]: filters.sortOrder } as Record<
+        string,
+        'asc' | 'desc'
+      >,
+    }
+
+    let cars: unknown[]
+    let total: number
+    try {
+      const [rows, count] = await Promise.all([
+        prisma.car.findMany({ ...listArgs, select: carListSelectWithName }),
+        prisma.car.count({ where }),
+      ])
+      cars = rows
+      total = count
+    } catch (e) {
+      if (!isMissingDbColumnError(e)) throw e
+      const rows = await prisma.car.findMany({
+        ...listArgs,
+        select: carListSelectBase,
+      })
+      cars = rows.map((c) => ({
+        ...c,
+        name: resolveCarDisplayName({
+          brand: c.brand,
+          model: c.model,
+          version: c.version,
+        }),
+      }))
+      total = await prisma.car.count({ where })
+    }
 
     return NextResponse.json({
       data: cars,
@@ -148,23 +187,41 @@ export async function POST(request: NextRequest) {
 
     const data = validation.data
 
-    // Gerar slug amigável + 4 dígitos numéricos e garantir unicidade
-    const baseSlug = generateSlug(data.brand, data.model, data.yearModel, data.color)
-    let slug = withNumericSlugSuffix(baseSlug, randomFourDigitSuffix())
-    let attempts = 0
-    while (attempts < 30) {
-      const existingCar = await prisma.car.findUnique({ where: { slug } })
-      if (!existingCar) break
-      slug = withNumericSlugSuffix(baseSlug, randomFourDigitSuffix())
-      attempts++
+    const name = resolveCarDisplayName({
+      name: data.name,
+      brand: data.brand,
+      model: data.model,
+      version: data.version,
+    })
+    if (!name.trim()) {
+      return NextResponse.json(
+        { error: 'Nome do carro inválido (preencha o nome ou marca/modelo).' },
+        { status: 400 },
+      )
     }
-    if (attempts >= 30) {
+
+    let slug: string
+    try {
+      slug = await createUniqueCarSlugGlobal(
+        data.brand,
+        data.model,
+        data.yearModel,
+        data.color,
+      )
+    } catch {
       return NextResponse.json({ error: 'Não foi possível gerar slug único' }, { status: 500 })
     }
 
     // Criar carro (id opcional: enviado pelo client para upload antes do create)
+    const versionNorm =
+      data.version != null && String(data.version).trim() !== ''
+        ? String(data.version).trim()
+        : null
+
     const createData: Record<string, unknown> = {
       ...data,
+      name,
+      version: versionNorm,
       slug,
       imagesThumbnails: data.imagesThumbnails ?? [],
       imagePaths: data.imagePaths ?? [],

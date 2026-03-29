@@ -19,6 +19,15 @@ const MOTORCYCLE_COLORS = [
   "Laranja", "Amarelo", "Marrom", "Rosa", "Roxo", "Grafite", "Outra",
 ] as const;
 
+function colorSelectValue(
+  color: string,
+  palette: readonly string[],
+): string | undefined {
+  if (!color.trim()) return undefined;
+  if (palette.includes(color)) return color;
+  return "Outra";
+}
+
 interface MotorcycleFormProps {
   motorcycleId?: string;
 }
@@ -272,7 +281,6 @@ export default function MotorcycleForm({ motorcycleId }: MotorcycleFormProps) {
         yearModel,
         mileage: Number.isNaN(mileage) || mileage < 0 ? 0 : mileage,
         price,
-        acceptsTrade: false,
         color: resolvedColor,
         features,
         images: imageUrls,
@@ -408,12 +416,11 @@ export default function MotorcycleForm({ motorcycleId }: MotorcycleFormProps) {
             <div>
               <Label className="mb-2 block"><span className="font-semibold">Cor *</span></Label>
               <Select
-                value={MOTORCYCLE_COLORS.includes(formData.color as any) ? formData.color : "Outra"}
+                value={colorSelectValue(formData.color, MOTORCYCLE_COLORS)}
                 onValueChange={(value) => {
                   setFormData({ ...formData, color: value });
                   if (value !== "Outra") setCustomColor("");
                 }}
-                required
               >
                 <SelectTrigger>
                   <SelectValue placeholder="Selecione a cor..." />

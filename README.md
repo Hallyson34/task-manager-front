@@ -109,6 +109,28 @@ Depois use esse **email** e **senha** para acessar o painel admin (ex.: `/admin/
 
 ---
 
+## Importação Shopcar (admin)
+
+A tela **`/admin/script`** e as rotas **`/api/admin/shopcar-vehicles`** e **`/api/admin/shopcar-image`** existem no código, mas **não devem ficar acessíveis em produção** para uso rotineiro.
+
+| Ambiente | Comportamento |
+| -------- | ------------- |
+| **Desenvolvimento** (`npm run dev`, `NODE_ENV !== "production"`) | Import no browser **habilitado**: item “Import Shopcar” no menu admin e rotas respondem normalmente (usuário admin). |
+| **Produção** (`next build` / deploy) | Import no browser **desabilitado**: a rota `/admin/script` retorna **404**, as APIs admin de Shopcar retornam **404**, e o item some do menu lateral. |
+| **Produção local ou emergência** (`next start` com build de produção) | Para **reabrir** a importação no browser, defina no `.env` ou `.env.local`: `NEXT_PUBLIC_ENABLE_SHOPCAR_IMPORT=true` e faça um novo build se necessário. |
+
+**Alternativa sem UI:** importação pelo terminal com dados em `sema-veiculos-shopcar/`:
+
+```bash
+npx tsx scripts/add-all-cars.ts
+```
+
+(veja comentários no topo do script para pré-requisitos e opções `--dry-run` / `--limit`.)
+
+A flag está implementada em `lib/admin/shopcar-import-flags.ts` (`shopcarImportAllowed()`).
+
+---
+
 ## 🚀 Rodando com Docker (Produção)
 
 Essa versão cria um build otimizado do Next.js e roda o app em modo `production`.

@@ -11,7 +11,7 @@ export async function GET(request: NextRequest) {
 
     const filters = listMotorcyclesFiltersSchema.parse({
       page: Number(searchParams.get('page')) || 1,
-      limit: Number(searchParams.get('limit')) || 20,
+      limit: Number(searchParams.get('limit')) || 100,
       brand: searchParams.get('brand') || undefined,
       model: searchParams.get('model') || undefined,
       yearMin: searchParams.get('yearMin') ? Number(searchParams.get('yearMin')) : undefined,

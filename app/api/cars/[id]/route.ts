@@ -2,7 +2,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { createClientServer } from "../../../../lib/supabase/server";
-import { updateCarSchema } from "../../../../lib/dto/car.dto";
+import {
+  updateCarSchema,
+  resolveCarDisplayName,
+} from "../../../../lib/dto/car.dto";
 import { createAuditLog, getClientIP, getUserAgent } from "../../../../lib/audit";
 import {
   generateSlug,
@@ -66,7 +69,7 @@ export async function PATCH(
       return NextResponse.json({ error: "Não autenticado" }, { status: 401 });
     }
 
-    const body = await request.json();
+    const body = (await request.json()) as Record<string, unknown>;
     const validation = updateCarSchema.safeParse(body);
 
     if (!validation.success) {
@@ -75,6 +78,11 @@ export async function PATCH(
         { status: 400 },
       );
     }
+
+    /** Só chaves enviadas no JSON — evita que `.default([])` do Zod em `partial()` sobrescreva imagens com array vazio. */
+    const requestedKeys = new Set(
+      Object.keys(body).filter((k) => k !== "id"),
+    );
 
     // Buscar estado anterior (para auditoria)
     const carBefore = await prisma.car.findUnique({ where: { id } });
@@ -89,9 +97,29 @@ export async function PATCH(
     const data = validation.data;
 
     const updatePayload: Record<string, unknown> = {
-      ...data,
       updatedById: user.id,
     };
+
+    for (const key of requestedKeys) {
+      if (!Object.prototype.hasOwnProperty.call(data, key)) continue;
+      updatePayload[key] = (data as Record<string, unknown>)[key];
+    }
+
+    if (requestedKeys.has("name")) {
+      updatePayload.name = resolveCarDisplayName({
+        name: data.name,
+        brand: (data.brand ?? carBefore.brand) as string,
+        model: (data.model ?? carBefore.model) as string,
+        version:
+          data.version !== undefined ? data.version : carBefore.version,
+      });
+    }
+    if (requestedKeys.has("version")) {
+      updatePayload.version =
+        data.version == null || String(data.version).trim() === ""
+          ? null
+          : String(data.version).trim();
+    }
 
     const slugFieldsChanged =
       (data.brand !== undefined && data.brand !== carBefore.brand) ||

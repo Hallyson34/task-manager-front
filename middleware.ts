@@ -36,23 +36,31 @@ export async function middleware(request: NextRequest) {
     data: { session },
   } = await supabase.auth.getSession();
 
+  const pathname = request.nextUrl.pathname;
+  /** Formulário de login vive em `app/admin/page.tsx` (rota `/admin`). */
+  const isAdminLoginRoute = pathname === "/admin" || pathname === "/admin/";
+
   const isAuthPage =
-    request.nextUrl.pathname.startsWith("/login") ||
-    request.nextUrl.pathname.startsWith("/auth");
+    pathname.startsWith("/login") ||
+    pathname.startsWith("/auth") ||
+    isAdminLoginRoute;
 
-  const isAdminPage = request.nextUrl.pathname.startsWith("/admin");
-  const isApiRoute = request.nextUrl.pathname.startsWith("/api");
+  const isAdminPage = pathname.startsWith("/admin");
+  const isApiRoute = pathname.startsWith("/api");
 
-  if (!session && isAdminPage) {
-    const redirectUrl = new URL("/login", request.url);
-    redirectUrl.searchParams.set("redirect", request.nextUrl.pathname);
+  if (!session && isAdminPage && !isAdminLoginRoute) {
+    const redirectUrl = new URL("/admin", request.url);
+    redirectUrl.searchParams.set(
+      "redirect",
+      pathname + request.nextUrl.search,
+    );
     return NextResponse.redirect(redirectUrl);
   }
 
   if (
     session &&
     isAuthPage &&
-    !request.nextUrl.pathname.includes("/update-password")
+    !pathname.includes("/update-password")
   ) {
     return NextResponse.redirect(new URL("/admin/dashboard", request.url));
   }
@@ -67,7 +75,7 @@ export async function middleware(request: NextRequest) {
       });
 
       if (!userResponse.ok) {
-        return NextResponse.redirect(new URL("/login", request.url));
+        return NextResponse.redirect(new URL("/admin", request.url));
       }
 
       const user = await userResponse.json();

@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback, useRef, useMemo } from "react";
 import Link from "next/link";
-import { Car, Bike, Loader2, AlertCircle, SearchX } from "lucide-react";
+import { Car, Bike, Loader2, AlertCircle, SearchX, Motorbike } from "lucide-react";
 import {
   VehicleCardList,
   VehicleCardListSkeleton,
@@ -293,7 +293,7 @@ export default function MotorcyclesListPage() {
           <div>
             <div className="flex items-center gap-2.5 mb-2">
               <div className="bg-green-600 p-1.5 rounded-lg shadow-lg shadow-green-600/20">
-                <Bike size={16} className="text-white" />
+                <Motorbike size={16} className="text-white" />
               </div>
               <h1 className="text-lg font-bold text-white">Motos</h1>
             </div>

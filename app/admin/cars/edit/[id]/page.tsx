@@ -1,4 +1,4 @@
-import CarForm from "@/app/admin/components/CarForm";
+import CarFormClient from "@/app/admin/components/CarFormClient";
 
 interface EditCarPageProps {
   params: Promise<{ id: string }>;
@@ -6,5 +6,5 @@ interface EditCarPageProps {
 
 export default async function EditCarPage({ params }: EditCarPageProps) {
   const { id } = await params;
-  return <CarForm carId={id} />;
+  return <CarFormClient carId={id} />;
 }

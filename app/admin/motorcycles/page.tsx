@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Bike, Plus, Search } from "lucide-react";
+import { Bike, Motorbike, Plus, Search } from "lucide-react";
 import Link from "next/link";
 import VehicleCardAdmin from "@/app/admin/components/VehicleCardAdmin";
 import { Motorcycle } from "@/types/vehicle";
@@ -12,7 +12,7 @@ export default function MotorcyclesListPage() {
   const [filteredMotorcycles, setFilteredMotorcycles] = useState<Motorcycle[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState("");
-  const [filterActive, setFilterActive] = useState<"all" | "active" | "inactive">("all");
+  const [filterActive, setFilterActive] = useState<"all" | "active" | "inactive">("active");
   const router = useRouter();
 
   useEffect(() => {
@@ -26,7 +26,7 @@ export default function MotorcyclesListPage() {
   const loadMotorcycles = async () => {
     try {
       setLoading(true);
-      const response = await fetch("/api/motorcycles");
+      const response = await fetch("/api/motorcycles?limit=100");
       const data = await response.json();
       const list = Array.isArray(data) ? data : (data?.data ?? []);
       setMotorcycles(list);
@@ -193,7 +193,7 @@ export default function MotorcyclesListPage() {
 
       {filteredMotorcycles.length === 0 ? (
         <div className="bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl p-12 text-center">
-          <Bike className="h-16 w-16 text-gray-600 mx-auto mb-4" />
+          <Motorbike className="h-16 w-16 text-gray-600 mx-auto mb-4" />
           <h3 className="text-xl font-semibold text-white mb-2">
             Nenhuma moto encontrada
           </h3>
@@ -202,7 +202,7 @@ export default function MotorcyclesListPage() {
               ? "Tente ajustar os filtros de busca"
               : "Comece adicionando sua primeira moto"}
           </p>
-          {!searchTerm && filterActive === "all" && (
+          {!searchTerm && filterActive !== "inactive" && (
             <Link
               href="/admin/motorcycles/new"
               className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 text-white font-semibold rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all"
